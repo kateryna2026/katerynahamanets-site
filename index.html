@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0D0D0D">
+<title>Kateryna Hamanets | NYC Real Estate · Serhant</title>
+<meta name="description" content="Kateryna Hamanets, real estate advisor at SERHANT. Buying, selling, renting and investing in NYC and South Florida.">
+<link rel="canonical" href="https://katerynahamanets.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://katerynahamanets.com/">
+<meta property="og:title" content="Kateryna Hamanets | NYC & South Florida Real Estate · SERHANT.">
+<meta property="og:description" content="Helping you find your place in NYC and South Florida, with personalized guidance and a trusted network of experts by your side.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cd:#F0EEE9; --lt:#F7F5F1; --mid:#E5E1D9; --warm:#D0CAC0;
+  --taupe:#A09488; --brown:#6B5E53; --ink:#231E1A;
+  --gold:#C8A87A; --gd:#8C6D45; --nh:72px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--cd);color:var(--ink);font-family:'Raleway',sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:300;height:var(--nh);background:rgba(240,238,233,0.96);backdrop-filter:blur(8px);border-bottom:0.5px solid var(--mid);display:flex;align-items:center;justify-content:space-between;padding:0 52px;transition:all .3s;}
+.logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:400;letter-spacing:0.07em;color:var(--ink);cursor:pointer;text-decoration:none;}
+.nav-r{display:flex;align-items:center;gap:36px;}
+.nav-r a{font-size:11px;letter-spacing:0.17em;text-transform:uppercase;color:var(--brown);text-decoration:none;cursor:pointer;transition:color .2s;font-weight:400;}
+.nav-r a:hover{color:var(--ink);}
+.ncta{padding:9px 22px;border:0.5px solid var(--ink);color:var(--ink)!important;transition:background .2s,color .2s!important;}
+.ncta:hover{background:var(--ink)!important;color:var(--cd)!important;}
+
+/* PAGES */
+.page{display:none;padding-top:var(--nh);}
+.page.active{display:block;}
+
+/* HERO */
+.hero{position:relative;min-height:calc(100vh - var(--nh));overflow:hidden;display:flex;align-items:flex-end;}
+.hero-video-wrap{position:absolute;inset:0;z-index:0;}
+.hero-video-wrap video{width:100%;height:100%;object-fit:cover;display:block;}
+.hero-video-wrap img.hero-fallback{width:100%;height:100%;object-fit:cover;display:block;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(35,30,26,.78) 0%,rgba(35,30,26,.18) 60%,transparent 100%);}
+.hero-content{position:relative;z-index:2;padding:0 52px 72px;width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;}
+.hero-eyebrow{font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:rgba(247,245,241,.65);margin-bottom:20px;text-align:center;}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(52px,8vw,110px);font-weight:700;line-height:1.05;color:#F7F5F1;margin-bottom:16px;max-width:1100px;text-align:center;letter-spacing:-0.01em;}
+.hero h1 em{font-style:italic;color:#F7F5F1;font-weight:600;}
+.hero-sub{font-size:15px;color:rgba(247,245,241,.82);margin-bottom:44px;max-width:480px;line-height:1.75;text-align:center;font-weight:300;letter-spacing:0.02em;}
+.ibts{display:flex;gap:0;border:0.5px solid rgba(247,245,241,.3);border-radius:2px;overflow:hidden;width:fit-content;margin-bottom:20px;}
+.ibt{padding:16px 44px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(247,245,241,.85);background:transparent;border:none;border-right:0.5px solid rgba(247,245,241,.2);cursor:pointer;transition:background .2s,color .2s;}
+.ibt:last-child{border-right:none;}
+.ibt:hover{background:rgba(247,245,241,.15);color:#F7F5F1;}
+.hero-hint{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:rgba(247,245,241,.5);}
+
+/* RULE */
+.rule{width:44px;height:1px;background:var(--gold);margin:0 auto;}
+
+/* FEATURED LISTINGS */
+.feat-sec{padding:80px 52px 88px;border-top:0.5px solid var(--mid);}
+.sec-lbl{font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:var(--taupe);margin-bottom:40px;}
+.feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--mid);}
+.fc{position:relative;cursor:pointer;overflow:hidden;}
+.fc img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform .65s ease;}
+.fc:hover img{transform:scale(1.04);}
+.fc-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(35,30,26,.76) 0%,transparent 52%);pointer-events:none;}
+.fc-body{position:absolute;bottom:0;left:0;right:0;padding:28px 32px;}
+.fc-badge{display:inline-block;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;padding:4px 10px;background:rgba(240,238,233,.13);border:0.5px solid rgba(240,238,233,.28);color:#F7F5F1;border-radius:1px;margin-bottom:10px;backdrop-filter:blur(4px);}
+.fc-price{font-family:'Playfair Display',serif;font-size:32px;font-weight:600;color:#F7F5F1;line-height:1;margin-bottom:6px;}
+.fc-addr{font-size:12px;letter-spacing:0.05em;color:rgba(247,245,241,.82);margin-bottom:4px;}
+.fc-meta{font-size:11px;color:rgba(247,245,241,.58);}
+.fc-cta{display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);border-bottom:0.5px solid var(--gold);padding-bottom:2px;}
+
+/* ABOUT STRIP (home) */
+.about-strip{display:grid;grid-template-columns:1fr 1fr;border-top:0.5px solid var(--mid);}
+.as-img{position:relative;overflow:hidden;aspect-ratio:4/5;}
+.as-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease;}
+.as-img:hover img{transform:scale(1.03);}
+.as-text{padding:72px 60px;display:flex;flex-direction:column;justify-content:center;background:var(--lt);}
+.as-text .eye{text-align:left;margin-bottom:20px;}
+.as-text h2{font-family:'Playfair Display',serif;font-size:clamp(32px,3.5vw,52px);font-weight:300;line-height:1.2;color:var(--ink);margin-bottom:20px;}
+.as-text h2 em{font-style:italic;color:var(--brown);}
+.as-text p{font-size:14px;color:var(--brown);line-height:1.85;margin-bottom:16px;}
+.as-quote{font-family:'Playfair Display',serif;font-size:18px;font-style:italic;color:var(--brown);line-height:1.7;border-left:2px solid var(--gold);padding-left:20px;margin:24px 0;}
+.stats-row{display:flex;gap:40px;margin-top:32px;padding-top:32px;border-top:0.5px solid var(--mid);}
+.stat-n{font-family:'Playfair Display',serif;font-size:40px;font-weight:300;color:var(--ink);line-height:1;margin-bottom:4px;}
+.stat-l{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--taupe);}
+
+/* GUIDES */
+.guides-sec{padding:80px 52px;border-top:0.5px solid var(--mid);}
+.gg{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--mid);}
+.gc{background:var(--lt);padding:48px 36px;cursor:pointer;transition:background .2s;}
+.gc:hover{background:var(--mid);}
+.gnum{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gd);margin-bottom:22px;}
+.gtitle{font-family:'Playfair Display',serif;font-size:30px;font-weight:600;line-height:1.15;color:var(--ink);margin-bottom:14px;}
+.gdesc{font-size:13px;color:var(--brown);line-height:1.75;margin-bottom:24px;}
+.garrow{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--gd);}
+
+/* TESTIMONIALS */
+.testi-sec{padding:80px 52px;border-top:0.5px solid var(--mid);}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.tc{background:var(--lt);border:0.5px solid var(--mid);padding:32px 28px;}
+.tq{font-family:'Playfair Display',serif;font-size:17px;font-style:italic;font-weight:400;color:var(--brown);line-height:1.8;margin-bottom:18px;}
+.tn{font-size:11px;font-weight:500;color:var(--ink);letter-spacing:0.04em;margin-bottom:3px;}
+.tr{font-size:10px;color:var(--taupe);letter-spacing:0.08em;}
+
+/* GALLERY STRIP */
+.gallery-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--mid);}
+.gal-cell{aspect-ratio:3/4;overflow:hidden;position:relative;cursor:pointer;}
+.gal-cell img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease;}
+.gal-cell:hover img{transform:scale(1.06);}
+.gal-ov{position:absolute;inset:0;background:rgba(35,30,26,.38);opacity:0;transition:opacity .25s;display:flex;align-items:center;justify-content:center;}
+.gal-cell:hover .gal-ov{opacity:1;}
+.gal-ov span{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--cd);}
+
+/* LISTING DETAIL */
+.ldp{padding:48px 52px 80px;}
+.lback{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--taupe);background:none;border:none;cursor:pointer;margin-bottom:40px;display:inline-block;transition:color .2s;}
+.lback:hover{color:var(--ink);}
+.lhero{display:grid;grid-template-columns:3fr 1fr;gap:2px;background:var(--mid);margin-bottom:8px;}
+.lmain{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;cursor:pointer;}
+.lthumbs{display:grid;grid-template-rows:repeat(3,1fr);gap:2px;}
+.lthumb{width:100%;height:100%;object-fit:cover;display:block;cursor:pointer;transition:opacity .2s;}
+.lthumb:hover{opacity:.75;}
+.linfo{display:grid;grid-template-columns:1fr 320px;gap:64px;margin-top:12px;}
+.lh1{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,46px);font-weight:300;color:var(--ink);line-height:1.1;margin-bottom:8px;}
+.lprice{font-family:'Playfair Display',serif;font-size:34px;font-weight:300;color:var(--ink);margin-bottom:24px;}
+.lspecs{display:flex;gap:36px;margin-bottom:32px;padding-bottom:32px;border-bottom:0.5px solid var(--mid);}
+.lsv{font-family:'Playfair Display',serif;font-size:30px;font-weight:300;color:var(--ink);line-height:1;}
+.lsl{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--taupe);margin-top:4px;}
+.ltxt{font-size:14px;color:var(--brown);line-height:1.85;margin-bottom:20px;}
+.ltxt h3{font-family:'Playfair Display',serif;font-size:20px;font-weight:400;color:var(--ink);margin:22px 0 10px;}
+.ltxt ul{padding-left:18px;}
+.ltxt li{margin-bottom:7px;}
+.lfacts{display:grid;grid-template-columns:1fr 1fr;border:0.5px solid var(--mid);margin:24px 0 32px;}
+.lf{padding:13px 16px;border-bottom:0.5px solid var(--mid);border-right:0.5px solid var(--mid);}
+.lf:nth-child(even){border-right:none;}
+.lfk{font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:var(--taupe);margin-bottom:3px;}
+.lfv{font-size:13px;color:var(--ink);}
+.lsidebar{position:sticky;top:calc(var(--nh) + 24px);}
+.lbox{background:var(--lt);border:0.5px solid var(--mid);padding:28px;}
+.lbox h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:400;color:var(--ink);margin-bottom:8px;}
+.lbox p{font-size:13px;color:var(--brown);line-height:1.7;margin-bottom:20px;}
+.arow{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:20px;border-bottom:0.5px solid var(--mid);}
+.aimg{width:48px;height:48px;border-radius:50%;object-fit:cover;border:1px solid var(--mid);}
+.aname{font-size:13px;font-weight:400;color:var(--ink);}
+.atitle{font-size:11px;color:var(--taupe);margin-top:2px;}
+
+/* FORMS */
+.ff{width:100%;padding:11px 13px;background:var(--cd);border:0.5px solid var(--warm);border-radius:1px;font-family:'Raleway',sans-serif;font-size:13px;font-weight:300;color:var(--ink);outline:none;margin-bottom:9px;-webkit-appearance:none;display:block;}
+.ff:focus{border-color:var(--gold);}
+.fta{height:80px;resize:none;}
+
+/* BUTTONS */
+.bdark{background:var(--ink);color:var(--cd);font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;padding:13px 28px;border:none;border-radius:1px;cursor:pointer;transition:opacity .2s;}
+.bdark:hover{opacity:.82;}
+.bdark.full{width:100%;padding:14px;}
+.bout{background:transparent;color:var(--ink);font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;padding:12px 28px;border:0.5px solid var(--warm);border-radius:1px;cursor:pointer;transition:background .2s;text-decoration:none;display:inline-block;text-align:center;}
+.bout:hover{background:var(--mid);}
+.bgold{background:transparent;color:var(--gd);font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;padding:12px 28px;border:0.5px solid var(--gold);border-radius:1px;cursor:pointer;transition:background .2s;}
+.bgold:hover{background:rgba(200,168,122,.13);}
+.ok{display:none;margin-top:12px;padding:12px 16px;background:rgba(200,168,122,.12);border:0.5px solid var(--gold);font-size:12px;color:var(--gd);letter-spacing:0.06em;text-align:center;}
+
+/* ABOUT PAGE (full) */
+.about-hero{position:relative;min-height:70vh;overflow:hidden;display:flex;align-items:flex-end;}
+.about-hero img.ah-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;}
+.ah-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(35,30,26,.8) 0%,rgba(35,30,26,.1) 70%);}
+.ah-content{position:relative;z-index:2;padding:0 52px 64px;}
+.ah-content h1{font-family:'Playfair Display',serif;font-size:clamp(44px,6vw,80px);font-weight:300;color:#F7F5F1;line-height:1.05;margin-bottom:12px;}
+.ah-content h1 em{font-style:italic;color:var(--gold);}
+.ah-content p{font-size:14px;color:rgba(247,245,241,.72);max-width:500px;line-height:1.8;}
+.about-body{display:grid;grid-template-columns:1fr 1fr;border-top:0.5px solid var(--mid);}
+.ab-l{padding:72px 52px;border-right:0.5px solid var(--mid);}
+.ab-l h2{font-family:'Playfair Display',serif;font-size:36px;font-weight:300;line-height:1.3;color:var(--ink);margin-bottom:24px;}
+.ab-l p{font-size:14px;color:var(--brown);line-height:1.85;margin-bottom:16px;}
+.ab-l blockquote{font-family:'Playfair Display',serif;font-size:19px;font-style:italic;color:var(--brown);line-height:1.7;border-left:2px solid var(--gold);padding:4px 0 4px 20px;margin:28px 0;}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;}
+.pill{font-size:10px;letter-spacing:0.09em;text-transform:uppercase;padding:6px 14px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);}
+.ab-r{padding:72px 52px;display:flex;flex-direction:column;justify-content:space-between;}
+.about-photos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:36px;}
+.about-photos img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;}
+.about-photos img:first-child{aspect-ratio:3/5;}
+
+/* GALLERY PAGE */
+.gallery-pg{padding:64px 52px 80px;}
+.gallery-4{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--mid);}
+.gal4-cell{overflow:hidden;cursor:pointer;}
+.gal4-cell img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;transition:transform .5s ease;}
+.gal4-cell:hover img{transform:scale(1.05);}
+
+/* CONNECT PAGE */
+.connect-pg{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - var(--nh));}
+.con-l{position:relative;overflow:hidden;}
+.con-l img{width:100%;height:100%;object-fit:cover;display:block;}
+.con-l-ov{position:absolute;inset:0;background:rgba(35,30,26,.42);}
+.con-l-txt{position:absolute;bottom:0;left:0;right:0;padding:52px;}
+.con-l-txt h2{font-family:'Playfair Display',serif;font-size:clamp(36px,4vw,60px);font-weight:300;color:#F7F5F1;line-height:1.1;margin-bottom:12px;}
+.con-l-txt h2 em{font-style:italic;color:var(--gold);}
+.con-l-txt p{font-size:13px;color:rgba(247,245,241,.7);line-height:1.75;max-width:380px;}
+.con-r{padding:72px 64px;display:flex;flex-direction:column;justify-content:center;background:var(--lt);}
+.con-r h3{font-family:'Playfair Display',serif;font-size:28px;font-weight:300;color:var(--ink);margin-bottom:28px;}
+.int-sel{display:flex;border:0.5px solid var(--warm);border-radius:1px;overflow:hidden;margin-bottom:18px;}
+.io{flex:1;padding:12px 6px;font-family:'Raleway',sans-serif;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--taupe);background:var(--lt);border:none;border-right:0.5px solid var(--warm);cursor:pointer;transition:all .2s;}
+.io:last-child{border-right:none;}
+.io.sel,.io:hover{background:var(--ink);color:var(--cd);}
+.fg{margin-bottom:14px;}
+.fg label{display:block;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--taupe);margin-bottom:7px;}
+.subBtn{width:100%;padding:15px;background:var(--ink);color:var(--cd);font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;border:none;border-radius:1px;cursor:pointer;transition:opacity .2s;margin-top:4px;}
+.subBtn:hover{opacity:.82;}
+.con-details{margin-top:36px;padding-top:32px;border-top:0.5px solid var(--mid);display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.cdet-l{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--taupe);margin-bottom:5px;}
+.cdet-v{font-size:13px;color:var(--brown);text-decoration:none;transition:color .2s;}
+.cdet-v:hover{color:var(--ink);}
+
+/* GUIDE DETAIL */
+.gdp{padding:64px 52px 80px;max-width:820px;margin:0 auto;}
+.gback{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--taupe);background:none;border:none;cursor:pointer;margin-bottom:40px;display:inline-block;transition:color .2s;}
+.gback:hover{color:var(--ink);}
+.geye{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:var(--gd);margin-bottom:10px;}
+.gtit{font-family:'Playfair Display',serif;font-size:56px;font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:14px;}
+.gintro{font-size:15px;color:var(--brown);line-height:1.85;margin-bottom:48px;border-bottom:0.5px solid var(--mid);padding-bottom:40px;}
+.steps{list-style:none;}
+.step{display:flex;gap:28px;padding:28px 0;border-bottom:0.5px solid var(--mid);}
+.step:last-child{border-bottom:none;}
+.stepn{font-size:10px;letter-spacing:0.12em;color:var(--gd);min-width:28px;padding-top:3px;font-weight:500;}
+.step h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:400;color:var(--ink);margin-bottom:7px;}
+.step p{font-size:13px;color:var(--brown);line-height:1.75;}
+
+/* SEARCH PAGE */
+.spg{padding:64px 52px 80px;}
+.spg h1{font-family:'Playfair Display',serif;font-size:56px;font-weight:300;color:var(--ink);margin-bottom:10px;line-height:1.05;}
+.ssub{font-size:14px;color:var(--brown);margin-bottom:44px;line-height:1.7;}
+.sbar{display:flex;border:0.5px solid var(--warm);border-radius:1px;overflow:hidden;background:var(--lt);margin-bottom:14px;}
+.sbar input{flex:1;border:none;padding:17px 20px;font-family:'Raleway',sans-serif;font-size:14px;font-weight:300;color:var(--ink);background:transparent;outline:none;}
+.sbar input::placeholder{color:var(--taupe);}
+.sbar select{border:none;border-left:0.5px solid var(--mid);padding:0 14px;font-family:'Raleway',sans-serif;font-size:12px;font-weight:300;color:var(--brown);background:var(--lt);cursor:pointer;outline:none;-webkit-appearance:none;}
+.sbar button{background:var(--ink);color:var(--cd);border:none;padding:0 28px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;cursor:pointer;}
+.nbhds{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:52px;}
+.nbhd{font-size:11px;padding:7px 16px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);cursor:pointer;transition:border-color .2s;background:var(--lt);}
+.nbhd:hover{border-color:var(--gold);color:var(--ink);}
+.scta{border:0.5px solid var(--mid);padding:60px;text-align:center;background:var(--lt);}
+.scta h2{font-family:'Playfair Display',serif;font-size:38px;font-weight:300;color:var(--ink);margin-bottom:12px;}
+.scta p{font-size:14px;color:var(--brown);margin-bottom:28px;line-height:1.7;}
+
+/* FOOTER */
+footer{border-top:0.5px solid var(--mid);padding:36px 52px;display:flex;justify-content:space-between;align-items:center;}
+.flogo{font-family:'Playfair Display',serif;font-size:15px;color:var(--taupe);letter-spacing:0.06em;}
+.flinks{display:flex;gap:24px;}
+.flinks a{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--taupe);text-decoration:none;transition:color .2s;}
+.flinks a:hover{color:var(--ink);}
+.ic-link{display:inline-flex;align-items:center;gap:7px;}
+.flinks a.ic-link{text-transform:none;letter-spacing:0.04em;font-size:11px;}
+.ic-link .ico{flex:none;width:14px;height:14px;}
+.flinks{align-items:center;flex-wrap:wrap;row-gap:10px;}
+.flegal{font-size:10px;color:var(--taupe);padding:0 52px 28px;}
+
+/* CAROUSEL */
+.carousel{display:none;position:fixed;inset:0;z-index:500;background:rgba(35,30,26,.96);align-items:center;justify-content:center;}
+.carousel.open{display:flex;}
+.carimg{max-height:85vh;max-width:88vw;object-fit:contain;display:block;}
+.carbtn{position:absolute;top:50%;transform:translateY(-50%);background:none;border:none;color:rgba(247,245,241,.8);font-size:44px;cursor:pointer;padding:16px;line-height:1;transition:color .2s;}
+.carbtn:hover{color:#F7F5F1;}
+.cprev{left:16px;}.cnext{right:16px;}
+.cclose{position:absolute;top:20px;right:28px;font-size:24px;background:none;border:none;color:rgba(247,245,241,.7);cursor:pointer;}
+.cclose:hover{color:#F7F5F1;}
+.cct{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:0.14em;color:rgba(247,245,241,.5);}
+
+@media(max-width:900px){
+  nav{padding:0 24px;}
+  .nav-r{gap:16px;}
+  .hero-content,.feat-sec,.guides-sec,.testi-sec,.ldp,.spg,.gdp,.gallery-pg,.about-hero .ah-content,.about-body .ab-l,.about-body .ab-r{padding-left:24px;padding-right:24px;}
+  .feat-grid,.gg,.tg,.about-strip,.connect-pg,.lhero,.linfo,.about-body,.gallery-strip,.gallery-4,.gal4-cell{grid-template-columns:1fr;}
+  .about-strip .as-img{aspect-ratio:16/9;}
+  .ab-r{padding:48px 24px;}
+  .con-l{min-height:50vw;}
+  .con-r{padding:48px 24px;}
+  .con-details{grid-template-columns:1fr;}
+  footer{flex-direction:column;gap:16px;text-align:center;}
+  .flegal{padding:0 24px 24px;text-align:center;}
+  .ibt{padding:14px 20px;}
+}
+
+
+/* Milestone cards */
+.milestone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--mid);margin-top:1px;}
+.milestone-card{position:relative;overflow:hidden;cursor:pointer;}
+.milestone-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .6s ease;}
+.milestone-card:hover img{transform:scale(1.05);}
+.milestone-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(35,30,26,.82) 0%,transparent 50%);pointer-events:none;}
+.milestone-body{position:absolute;bottom:0;left:0;right:0;padding:20px 22px;}
+.milestone-tag{display:inline-block;font-size:8px;letter-spacing:0.14em;text-transform:uppercase;padding:3px 10px;background:rgba(200,168,122,.25);border:0.5px solid var(--gold);color:var(--gold);border-radius:1px;margin-bottom:8px;}
+.milestone-title{font-family:'Playfair Display',serif;font-size:18px;font-weight:300;color:#F7F5F1;line-height:1.2;margin-bottom:4px;}
+.milestone-sub{font-size:10px;color:rgba(247,245,241,.6);letter-spacing:0.06em;}
+
+
+/* ── RESOURCES PAGE ── */
+.res-hero{padding:80px 52px 56px;border-bottom:0.5px solid var(--mid);}
+.res-hero h1{font-family:'Playfair Display',serif;font-size:clamp(40px,5vw,72px);font-weight:600;line-height:1.1;color:var(--ink);margin-bottom:12px;}
+.res-hero h1 em{font-style:italic;color:var(--brown);}
+.res-hero p{font-size:14px;color:var(--brown);line-height:1.8;max-width:560px;}
+.res-tabs{display:flex;gap:0;border-bottom:0.5px solid var(--mid);padding:0 52px;}
+.res-tab{padding:16px 28px;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--taupe);cursor:pointer;border-bottom:2px solid transparent;transition:all .2s;background:none;border-top:none;border-left:none;border-right:none;font-family:'Raleway',sans-serif;}
+.res-tab.active{color:var(--ink);border-bottom:2px solid var(--gold);}
+.res-tab:hover{color:var(--ink);}
+.res-panel{display:none;padding:52px 52px 80px;}
+.res-panel.active{display:block;}
+
+/* Calculator shared styles */
+.calc-wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;}
+.calc-inputs{display:flex;flex-direction:column;gap:20px;}
+.calc-label{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--taupe);margin-bottom:7px;display:block;}
+.calc-input{width:100%;padding:13px 16px;background:var(--lt);border:0.5px solid var(--warm);border-radius:1px;font-family:'Raleway',sans-serif;font-size:14px;font-weight:300;color:var(--ink);outline:none;-webkit-appearance:none;}
+.calc-input:focus{border-color:var(--gold);}
+.calc-select{width:100%;padding:13px 16px;background:var(--lt);border:0.5px solid var(--warm);border-radius:1px;font-family:'Raleway',sans-serif;font-size:14px;font-weight:300;color:var(--ink);outline:none;-webkit-appearance:none;cursor:pointer;}
+.calc-range{width:100%;accent-color:var(--gold);}
+.calc-range-val{font-family:'Playfair Display',serif;font-size:22px;font-weight:300;color:var(--ink);}
+.calc-results{background:var(--ink);padding:40px;position:sticky;top:calc(var(--nh) + 24px);}
+.calc-result-main{font-family:'Playfair Display',serif;font-size:52px;font-weight:600;color:var(--cd);line-height:1;margin-bottom:6px;}
+.calc-result-label{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:32px;}
+.calc-result-row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:0.5px solid rgba(240,238,233,.1);}
+.calc-result-row:last-child{border-bottom:none;}
+.calc-result-key{font-size:12px;color:rgba(240,238,233,.55);letter-spacing:0.04em;}
+.calc-result-val{font-size:14px;color:var(--cd);font-family:'Playfair Display',serif;font-weight:300;}
+.calc-result-note{font-size:10px;color:rgba(240,238,233,.35);line-height:1.65;margin-top:24px;padding-top:20px;border-top:0.5px solid rgba(240,238,233,.1);}
+.calc-cta{margin-top:24px;width:100%;padding:14px;background:var(--gold);color:var(--ink);font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;border:none;cursor:pointer;transition:opacity .2s;}
+.calc-cta:hover{opacity:.85;}
+
+/* Investment Guide */
+.invest-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--mid);}
+.invest-card{background:var(--lt);padding:40px 36px;}
+.invest-num{font-family:'Playfair Display',serif;font-size:48px;font-weight:300;color:rgba(200,168,122,.25);line-height:1;margin-bottom:12px;}
+.invest-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:400;color:var(--ink);margin-bottom:10px;}
+.invest-text{font-size:13px;color:var(--brown);line-height:1.8;}
+.invest-text ul{padding-left:16px;margin-top:8px;}
+.invest-text li{margin-bottom:6px;}
+.invest-tip{margin-top:14px;padding:12px 14px;background:rgba(200,168,122,.1);border-left:2px solid var(--gold);}
+.invest-tip p{font-size:12px;color:var(--gd);font-style:italic;line-height:1.65;}
+
+/* Hero animations */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.hero-eyebrow { animation: fadeUp 0.9s ease forwards; opacity: 0; animation-delay: 0.4s; }
+.hero h1      { animation: fadeUp 1s ease forwards;  opacity: 0; animation-delay: 0.75s; }
+.hero-sub     { animation: fadeUp 0.9s ease forwards; opacity: 0; animation-delay: 1.1s; }
+.ibts         { animation: fadeUp 0.8s ease forwards; opacity: 0; animation-delay: 1.4s; }
+.hero-hint    { animation: fadeIn 1s ease forwards;   opacity: 0; animation-delay: 1.8s; }
+.cred-band{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:0.5px solid var(--mid);background:var(--lt);}
+.cred-band .cb{padding:40px 24px;text-align:center;border-right:0.5px solid var(--mid);}
+.cred-band .cb:last-child{border-right:none;}
+.cb-v{font-family:'Playfair Display',serif;font-size:clamp(20px,2vw,28px);font-weight:400;color:var(--ink);margin-bottom:8px;}
+.cb-l{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--taupe);line-height:1.6;}
+.val-cta{background:var(--ink);padding:88px 52px;text-align:center;}
+.val-cta h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,54px);font-weight:300;color:var(--cd);margin-bottom:16px;line-height:1.15;}
+.val-cta h2 em{font-style:italic;color:var(--gold);}
+.val-cta p{font-size:14px;color:rgba(240,238,233,.7);margin:0 auto 32px;max-width:460px;line-height:1.8;}
+@media(max-width:900px){.cred-band{grid-template-columns:1fr 1fr;}.cred-band .cb{border-bottom:0.5px solid var(--mid);}.cred-band .cb:last-child{grid-column:1/-1;}}
+.q-head{padding:88px 52px 48px;}
+.q-eye{font-size:10px;letter-spacing:0.26em;text-transform:uppercase;color:var(--taupe);margin-bottom:18px;}
+.q-head h1{font-family:'Playfair Display',serif;font-size:clamp(44px,6vw,84px);font-weight:400;line-height:1.02;color:var(--ink);margin-bottom:16px;}
+.q-head h1 em{font-style:italic;color:var(--brown);}
+.q-head p{font-size:14px;color:var(--brown);max-width:480px;line-height:1.8;}
+.q-grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;padding:0 52px 96px;align-items:start;}
+.q-photo{position:sticky;top:calc(var(--nh) + 24px);aspect-ratio:4/5;overflow:hidden;}
+.q-photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;}
+.q-block{margin-bottom:34px;}
+.q-q{font-family:'Playfair Display',serif;font-size:22px;font-weight:400;color:var(--ink);margin-bottom:14px;}
+.q-q span,.q-l span{font-family:'Raleway',sans-serif;font-size:11px;color:var(--taupe);font-weight:300;}
+.q-l{display:block;font-size:12px;color:var(--brown);margin:0 0 8px 4px;}
+.q-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.q-in{width:100%;padding:15px 22px;background:#fff;border:0.5px solid var(--mid);border-radius:999px;font-family:'Raleway',sans-serif;font-size:14px;font-weight:300;color:var(--ink);outline:none;-webkit-appearance:none;appearance:none;}
+select.q-in{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23231E1A'/%3E%3C/svg%3E") no-repeat right 22px center;cursor:pointer;}
+.q-in:focus{border-color:var(--gold);}
+.q-ta{border-radius:22px;min-height:120px;resize:vertical;}
+.q-radios{display:flex;flex-wrap:wrap;gap:10px;}
+.q-r{display:flex;align-items:center;cursor:pointer;}
+.q-r input{position:absolute;opacity:0;pointer-events:none;}
+.q-r span{padding:11px 20px;border:0.5px solid var(--warm);border-radius:999px;font-size:13px;color:var(--brown);background:#fff;transition:all .2s;}
+.q-r:hover span{border-color:var(--ink);}
+.q-r input:checked+span{background:var(--ink);color:var(--cd);border-color:var(--ink);}
+.q-r input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px;}
+.q-send{padding:16px 56px;background:var(--ink);color:var(--cd);border:none;border-radius:999px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;cursor:pointer;transition:opacity .2s;}
+.q-send:hover{opacity:.82;}
+.q-contact{margin-top:48px;padding-top:28px;border-top:0.5px solid var(--mid);display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;font-size:12px;color:var(--brown);}
+.q-contact a{color:var(--brown);text-decoration:none;}
+.q-contact a:hover{color:var(--ink);}
+@media(max-width:900px){.q-head{padding:56px 24px 32px;}.q-grid{grid-template-columns:1fr;gap:32px;padding:0 24px 64px;}.q-photo{position:relative;top:0;aspect-ratio:1/1;}.q-row{grid-template-columns:1fr;}}
+.hood-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:36px;}
+.hood-links a{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--gd);cursor:pointer;text-decoration:none;}
+.hood-links a:hover{color:var(--ink);}
+.hood-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--mid);border:0.5px solid var(--mid);}
+.hood{background:var(--lt);padding:32px 28px;display:flex;flex-direction:column;}
+.hood-area{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-d,#8C6D45);margin-bottom:10px;}
+.hood-name{font-family:'Playfair Display',serif;font-size:24px;color:var(--ink);margin-bottom:12px;}
+.hood-desc{font-size:13px;color:var(--brown);line-height:1.75;margin-bottom:16px;flex:1;}
+.hood-row{font-size:12px;color:var(--brown);line-height:1.6;margin-bottom:8px;}
+.hood-row span{display:block;font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:var(--taupe);margin-bottom:2px;}
+.hood-cta{margin-top:12px;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gd);cursor:pointer;}
+.hood-cta:hover{color:var(--ink);}
+.bc-wrap{display:none;position:fixed;inset:0;z-index:9998;background:rgba(35,30,26,.6);backdrop-filter:blur(5px);align-items:center;justify-content:center;padding:20px;}
+.bc-wrap.open{display:flex;animation:fadeIn .4s ease;}
+.bc-box{position:relative;display:grid;grid-template-columns:2fr 3fr;max-width:760px;width:100%;background:var(--lt);box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden;}
+.bc-photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;}
+.bc-body{padding:40px 36px;}
+.bc-eye{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:var(--taupe);margin-bottom:12px;}
+.bc-body h3{font-family:'Playfair Display',serif;font-size:32px;font-weight:400;color:var(--ink);line-height:1.1;margin-bottom:12px;}
+.bc-body h3 em{font-style:italic;color:var(--brown);}
+.bc-body p{font-size:13px;color:var(--brown);line-height:1.7;margin-bottom:20px;}
+#bc-form{display:flex;flex-direction:column;gap:10px;}
+#bc-form .q-in{padding:13px 20px;}
+.bc-x{position:absolute;top:10px;right:14px;background:none;border:none;font-size:28px;color:var(--brown);cursor:pointer;line-height:1;z-index:2;}
+.bc-done{display:none;padding:14px 18px;background:rgba(200,168,122,.12);border:0.5px solid var(--gold);font-size:13px;color:var(--gd);}
+@media(max-width:900px){.hood-grid{grid-template-columns:1fr;}.bc-box{grid-template-columns:1fr;}.bc-photo{display:none;}.bc-body{padding:36px 24px;}}
+@media(max-width:900px){.about-photo{position:relative!important;top:0!important;height:auto!important;aspect-ratio:4/5;}}
+.lc{margin-top:32px;padding-top:28px;border-top:0.5px solid var(--mid);}
+.lc-t{font-family:'Playfair Display',serif;font-size:26px;font-weight:400;color:var(--ink);margin-bottom:16px;}
+.lc-row{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:0.5px solid var(--mid);text-decoration:none;color:var(--gd);transition:color .2s;}
+.lc-row:hover{color:var(--ink);}
+.lc-l{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--taupe);width:90px;}
+.lc-v{font-size:14px;color:var(--ink);}
+.rv-grid{grid-template-columns:repeat(2,1fr);}
+.rv-stars{color:var(--gold);font-size:14px;letter-spacing:3px;margin-bottom:14px;}
+@media(max-width:900px){.rv-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="logo" onclick="sp('home')" style="cursor:pointer;display:flex;align-items:center;gap:0;">
+    <span style="font-family:'Playfair Display',serif;font-size:17px;font-weight:600;letter-spacing:0.04em;color:#231E1A;">Kateryna Hamanets</span>
+    <span style="font-family:'Raleway',sans-serif;font-size:11px;font-weight:300;color:#D0CAC0;margin:0 8px;">|</span>
+    <a href="https://serhant.com/agents/katerynahamanets" target="_blank" style="font-family:'Raleway',sans-serif;font-size:10px;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;color:#A09488;text-decoration:none;transition:color .2s;" onmouseover="this.style.color='#231E1A'" onmouseout="this.style.color='#A09488'">Serhant</a>
+  </span>
+  <div class="nav-r">
+    <a onclick="sp('about')">About me</a>
+    <a onclick="sp('resources')">Resources</a>
+    <a class="ncta" onclick="sp('connect')">Let's connect</a>
+  </div>
+</nav>
+
+<!-- ══════════════════ HOME ══════════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO with video fallback -->
+  <section class="hero">
+    <div class="hero-video-wrap">
+      <video id="hero-video" autoplay loop playsinline muted webkit-playsinline x5-playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;">
+        <source src="media/hero-video.mp4" type="video/mp4">
+      </video>
+      
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content" style="text-align:center;display:flex;flex-direction:column;align-items:center;">
+      <div class="hero-eyebrow">Kateryna Hamanets &middot; Serhant</div>
+      <h1>Your next move<br/><em>deserves a strategy.</em></h1>
+      <p class="hero-sub" style="font-size:13px;letter-spacing:0.28em;text-transform:uppercase;">NYC &amp; South Florida</p>
+      
+      <div class="ibts">
+        <button class="ibt" onclick="sc('rent')">I want to rent</button>
+        <button class="ibt" onclick="sc('sell')">I want to sell</button>
+        <button class="ibt" onclick="sc('buy')">I want to buy</button>
+      </div>
+      <a onclick="sp('search')" style="margin-top:22px;font-size:11px;letter-spacing:0.14em;text-transform:lowercase;color:rgba(247,245,241,.75);cursor:pointer;border-bottom:0.5px solid rgba(247,245,241,.4);padding-bottom:2px;">or just looking? browse homes &rarr;</a>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <div class="about-strip">
+    <div class="as-img">
+      <img src="media/photo-d7ef4b9b.jpg" style="object-position:center 20%;" alt="Kateryna Hamanets"/>
+    </div>
+    <div class="as-text">
+      <div class="eye" style="font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:var(--taupe);margin-bottom:20px;">About Kateryna</div>
+      <h2>Hi, I&rsquo;m <em>Kateryna.</em></h2>
+      <p>Helping you find your place in NYC and South Florida, with personalized guidance and a trusted network of experts by your side.</p>
+
+      <div style="margin-top:32px;display:flex;gap:12px;flex-wrap:wrap;"><button class="bdark" onclick="sp('connect')">Let&rsquo;s connect</button><button class="bgold" onclick="sp('about')">About me</button></div>
+    </div>
+  </div>
+
+  <!-- REVIEWS (real Google reviews) -->
+  <section class="testi-sec">
+    <div class="sec-lbl">In their words</div>
+    <div class="tg rv-grid">
+      <div class="tc"><div class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="tq">&ldquo;Excellent experience with SERHANT, and especially with Kateryna Hamanets. She truly listened to all my preferences and curated a very precise and thoughtful selection of properties. We found the best possible option, and she guided me through every step of the process with professionalism and care. Always available, detail-oriented, and incredibly helpful &mdash; she even helped us secure the best unit in the building. I couldn&rsquo;t be happier and highly recommend both SERHANT and Kateryna.&rdquo;</div><div class="tn">Nitovkin</div><div class="tr">Buyer &middot; Google review</div></div>
+      <div class="tc"><div class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="tq">&ldquo;I just moved in to an apartment with the help of Kateryna. She was so friendly and helpful in answering all my questions, and going above and beyond during the pre and post lease signing process. Would love to work with her again!&rdquo;</div><div class="tn">Tim J.</div><div class="tr">Renter &middot; Google review</div></div>
+      <div class="tc"><div class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="tq">&ldquo;I had such a great experience working with Katerina and her partner Alexander in NYC. Finding the right apartment here can be overwhelming, but Katerina made the entire process feel smooth and stress-free. She was attentive, responsive, and truly understood what I was looking for.&rdquo;</div><div class="tn">Aldric</div><div class="tr">Renter &middot; Google review</div></div>
+      <div class="tc"><div class="rv-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="tq">&ldquo;Renting an apartment through Serhant, and Kateryna Hamanets was fantastic throughout the whole process. Really responsive, professional, and easy to work with.&rdquo;</div><div class="tn">Shane H.</div><div class="tr">Renter &middot; Google review</div></div>
+    </div>
+    <div style="text-align:center;margin-top:36px;">
+      <a href="https://www.google.com/maps/place/?q=place_id:ChIJs0GwcsBbwokRIXdZ0KN3kv8" target="_blank" rel="noopener" class="bgold" style="text-decoration:none;display:inline-block;">Read reviews on Google &rarr;</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="flogo"><span style="font-family:'Playfair Display',serif;letter-spacing:0.04em;font-weight:500;">Kateryna Hamanets</span> <span style="color:#D0CAC0;margin:0 6px;">|</span> <a href="https://serhant.com/agents/katerynahamanets" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#A09488;text-decoration:none;">Serhant</a></div>
+    <div class="flinks">
+      <a href="https://serhant.com/agents/katerynahamanets" target="_blank">Serhant</a>
+      <a class="ic-link" href="https://www.instagram.com/katerynahamanets/" target="_blank"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg><span>@katerynahamanets</span></a>
+      <a class="ic-link" href="https://www.linkedin.com/in/kateryna-hamanets-4340331a8/" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10.5V17M8 7.2v.1M12 17v-3.6c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V17M12 10.5V17"/></svg><span>Kateryna Hamanets</span></a>
+      <a class="ic-link" href="tel:+12128589502"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a12 12 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg><span>+1 (212) 858-9502</span></a>
+      <a class="ic-link" href="mailto:kath@serhant.com"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><span>kath@serhant.com</span></a>
+    </div>
+  </footer>
+  <div class="flegal">&copy; 2025 Kateryna Hamanets &middot; Licensed Real Estate Salesperson &middot; Serhant &middot; LIC# 10401385643 &middot; All rights reserved.</div>
+</div>
+
+<!-- ══════════════ SEARCH ══════════════ -->
+<div id="page-search" class="page">
+<div class="spg">
+  <button class="gback" onclick="sp('home')">&#8592; Back</button>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--mid);margin-bottom:2px;">
+    <div style="background:var(--lt);padding:72px 52px;display:flex;flex-direction:column;justify-content:center;">
+      <div style="font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:var(--taupe);margin-bottom:24px;">Search properties</div>
+      <h1 style="font-family:'Playfair Display',serif;font-size:clamp(38px,4.5vw,64px);font-weight:300;line-height:1.1;color:var(--ink);margin-bottom:20px;">Find your home<br/><em style="font-style:italic;color:var(--brown);">in New York City</em></h1>
+      <p style="font-size:14px;color:var(--brown);line-height:1.8;margin-bottom:36px;max-width:400px;">Browse my full inventory of listings &mdash; condos, co-ops, rentals, and new development across NYC and Florida &mdash; powered by Serhant.</p>
+      <div style="display:flex;flex-direction:column;gap:12px;max-width:340px;">
+        <a href="https://serhant.com/agents/katerynahamanets" target="_blank" class="bdark" style="text-decoration:none;text-align:center;padding:16px;">View all my listings on Serhant</a>
+        <a href="https://serhant.com/home-search/listings" target="_blank" class="bgold" style="text-decoration:none;text-align:center;">Search all NYC properties &rarr;</a>
+      </div>
+    </div>
+    <div style="background:var(--mid);display:grid;grid-template-columns:1fr 1fr;gap:2px;">
+      <a href="https://serhant.com/buy" target="_blank" style="background:var(--lt);padding:40px 32px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:background .2s;" onmouseover="this.style.background='var(--mid)'" onmouseout="this.style.background='var(--lt)'">
+        <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gd);margin-bottom:16px;">Buy</div>
+        <div style="font-family:'Playfair Display',serif;font-size:26px;font-weight:300;color:var(--ink);line-height:1.2;margin-bottom:12px;">Purchase<br/>a home</div>
+        <div style="font-size:12px;color:var(--brown);line-height:1.6;margin-bottom:20px;">Condos, co-ops, townhouses &amp; new development across NYC and Florida.</div>
+        <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gd);">Browse &rarr;</div>
+      </a>
+      <a href="https://serhant.com/rent" target="_blank" style="background:var(--lt);padding:40px 32px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:background .2s;" onmouseover="this.style.background='var(--mid)'" onmouseout="this.style.background='var(--lt)'">
+        <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gd);margin-bottom:16px;">Rent</div>
+        <div style="font-family:'Playfair Display',serif;font-size:26px;font-weight:300;color:var(--ink);line-height:1.2;margin-bottom:12px;">Find a<br/>rental</div>
+        <div style="font-size:12px;color:var(--brown);line-height:1.6;margin-bottom:20px;">Apartments and homes for rent in Manhattan, Brooklyn &amp; beyond.</div>
+        <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gd);">Browse &rarr;</div>
+      </a>
+      <a href="https://serhant.com/new-development" target="_blank" style="background:var(--lt);padding:40px 32px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:background .2s;" onmouseover="this.style.background='var(--mid)'" onmouseout="this.style.background='var(--lt)'">
+        <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gd);margin-bottom:16px;">New Dev</div>
+        <div style="font-family:'Playfair Display',serif;font-size:26px;font-weight:300;color:var(--ink);line-height:1.2;margin-bottom:12px;">New<br/>development</div>
+        <div style="font-size:12px;color:var(--brown);line-height:1.6;margin-bottom:20px;">The latest new construction and pre-sale opportunities in NYC.</div>
+        <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gd);">Browse &rarr;</div>
+      </a>
+      <a href="https://serhant.com/agents/katerynahamanets" target="_blank" style="background:var(--ink);padding:40px 32px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:opacity .2s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
+        <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">My listings</div>
+        <div style="font-family:'Playfair Display',serif;font-size:26px;font-weight:300;color:var(--cd);line-height:1.2;margin-bottom:12px;">Kateryna's<br/>active listings</div>
+        <div style="font-size:12px;color:rgba(240,238,233,.65);line-height:1.6;margin-bottom:20px;">All properties I'm currently representing, updated in real time.</div>
+        <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);">View on Serhant &rarr;</div>
+      </a>
+    </div>
+  </div>
+
+  <div style="border:0.5px solid var(--mid);border-top:none;padding:40px 52px;background:var(--lt);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;">
+    <div>
+      <div style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--taupe);margin-bottom:6px;">Powered by</div>
+      <div style="font-size:13px;color:var(--brown);">Serhant &middot; Real Estate Board of New York (RLS) &middot; Live MLS data</div>
+    </div>
+    <a href="https://serhant.com/agents/katerynahamanets" target="_blank" class="bgold" style="text-decoration:none;white-space:nowrap;">Open Serhant search &rarr;</a>
+  </div>
+
+</div>
+<footer><div class="flogo"><span style="font-family:'Playfair Display',serif;letter-spacing:0.04em;font-weight:500;">Kateryna Hamanets</span> <span style="color:#D0CAC0;margin:0 6px;">|</span> <a href="https://serhant.com/agents/katerynahamanets" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#A09488;text-decoration:none;">Serhant</a></div><div class="flinks"><a href="https://serhant.com/agents/katerynahamanets" target="_blank">Serhant</a><a href="https://serhant.com/home-search/listings" target="_blank">All listings</a></div></footer>
+</div>
+
+
+
+<!-- ══════════════ GUIDES ══════════════ -->
+<div id="page-guides" class="page">
+<div id="guide-list" style="padding:64px 52px 80px;">
+  <button class="gback" onclick="sp('home')">&#8592; Back</button>
+  <div class="sec-lbl" style="margin-bottom:40px;">Client resources</div>
+  <div class="gg">
+    <div class="gc" onclick="sg('buyer')"><div class="gnum">01</div><div class="gtitle">Buyer's Guide</div><div class="gdesc">From pre-approval to closing keys.</div><div class="garrow">Read &rarr;</div></div>
+    <div class="gc" onclick="sg('seller')"><div class="gnum">02</div><div class="gtitle">Seller's Guide</div><div class="gdesc">Price, prepare, and close at maximum value.</div><div class="garrow">Read &rarr;</div></div>
+    <div class="gc" onclick="sg('renter')"><div class="gnum">03</div><div class="gtitle">Renter's Guide</div><div class="gdesc">Navigate NYC rentals without the stress.</div><div class="garrow">Read &rarr;</div></div>
+  </div>
+</div>
+<div id="guide-buyer" class="gdp" style="display:none;"><button class="gback" onclick="cg()">&#8592; All guides</button><div class="geye">01 &mdash; Buyer</div><h1 class="gtit">Buyer's Guide</h1><p class="gintro">Buying in NYC is one of the most significant decisions you'll make. I guide buyers through every stage with data-driven strategy and genuine care.</p><ul class="steps"><li class="step"><div class="stepn">01</div><div><h3>Define your goals</h3><p>We'll align on timeline, neighborhoods, must-haves, and deal-breakers before a single search begins.</p></div></li><li class="step"><div class="stepn">02</div><div><h3>Get pre-approved</h3><p>A strong pre-approval is essential in NYC. I'll connect you with trusted lenders who know the local market.</p></div></li><li class="step"><div class="stepn">03</div><div><h3>Co-ops vs condos</h3><p>NYC's ownership landscape is unique. I'll explain board approvals, financials, and what each type means for your life.</p></div></li><li class="step"><div class="stepn">04</div><div><h3>Tour strategically</h3><p>Every showing has a purpose. I curate only properties that genuinely match your criteria.</p></div></li><li class="step"><div class="stepn">05</div><div><h3>Make a competitive offer</h3><p>With my economics background, I analyze comps and structure offers that are strong without overpaying.</p></div></li><li class="step"><div class="stepn">06</div><div><h3>Attorney review &amp; due diligence</h3><p>A real estate attorney reviews the contract and building financials. I coordinate the full process.</p></div></li><li class="step"><div class="stepn">07</div><div><h3>Board package (co-op)</h3><p>I'll help you prepare a polished package and coach you through the board interview.</p></div></li><li class="step"><div class="stepn">08</div><div><h3>Close with confidence</h3><p>Final walkthrough, closing table, and keys in hand. I stay with you all the way through.</p></div></li></ul><div style="margin-top:48px;"><button class="bdark" onclick="sc('buy')">Start your search with Kateryna &rarr;</button></div></div>
+<div id="guide-seller" class="gdp" style="display:none;"><button class="gback" onclick="cg()">&#8592; All guides</button><div class="geye">02 &mdash; Seller</div><h1 class="gtit">Seller's Guide</h1><p class="gintro">Selling in NYC requires the right pricing, positioning, and execution. My economics background and Serhant's platform are your advantage.</p><ul class="steps"><li class="step"><div class="stepn">01</div><div><h3>Market analysis &amp; pricing</h3><p>Data-driven pricing based on real comps &mdash; every number is justified, never guesswork.</p></div></li><li class="step"><div class="stepn">02</div><div><h3>Prepare &amp; stage</h3><p>Strategic staging and targeted improvements can significantly affect buyer perception and final price.</p></div></li><li class="step"><div class="stepn">03</div><div><h3>Serhant-level marketing</h3><p>Professional photography, video, digital campaigns, and NYC's most recognized brokerage reach.</p></div></li><li class="step"><div class="stepn">04</div><div><h3>Showings &amp; open houses</h3><p>I coordinate all logistics, gather feedback, and keep you fully informed throughout.</p></div></li><li class="step"><div class="stepn">05</div><div><h3>Review &amp; evaluate offers</h3><p>Price, contingencies, financing strength &mdash; I walk through every detail with you.</p></div></li><li class="step"><div class="stepn">06</div><div><h3>Negotiate on your behalf</h3><p>My job is to protect your interests and close at the strongest possible terms.</p></div></li><li class="step"><div class="stepn">07</div><div><h3>Contract to closing</h3><p>I coordinate attorneys, buyer's agent, and building management to keep everything on track.</p></div></li></ul><div style="margin-top:48px;"><button class="bdark" onclick="sc('sell')">Get a free valuation &rarr;</button></div></div>
+<div id="guide-renter" class="gdp" style="display:none;"><button class="gback" onclick="cg()">&#8592; All guides</button><div class="geye">03 &mdash; Renter</div><h1 class="gtit">Renter's Guide</h1><p class="gintro">NYC rentals move fast and the process is unlike most cities. Here's how to navigate it with precision and no surprises.</p><ul class="steps"><li class="step"><div class="stepn">01</div><div><h3>Know your real budget</h3><p>Most landlords require income of 40&ndash;45x monthly rent. Factor in broker fees and a security deposit from day one.</p></div></li><li class="step"><div class="stepn">02</div><div><h3>Prepare documents in advance</h3><p>Last 2 pay stubs, tax returns, bank statements, reference letter &mdash; ready before we start.</p></div></li><li class="step"><div class="stepn">03</div><div><h3>Define your priorities</h3><p>Neighborhood, commute, pets, laundry &mdash; we'll rank what truly matters so every showing counts.</p></div></li><li class="step"><div class="stepn">04</div><div><h3>Move decisively</h3><p>Great apartments go in 24&ndash;72 hours. I'll help you act quickly and confidently.</p></div></li><li class="step"><div class="stepn">05</div><div><h3>Review your lease carefully</h3><p>Renewal terms, subletting rules, pet clauses &mdash; I'll make sure you understand every line.</p></div></li><li class="step"><div class="stepn">06</div><div><h3>Document your move-in</h3><p>Photos of every room on day one protect your security deposit at move-out.</p></div></li></ul><div style="margin-top:48px;"><button class="bdark" onclick="sc('rent')">Find a rental with Kateryna &rarr;</button></div></div>
+<footer><div class="flogo"><span style="font-family:'Playfair Display',serif;letter-spacing:0.04em;font-weight:500;">Kateryna Hamanets</span> <span style="color:#D0CAC0;margin:0 6px;">|</span> <a href="https://serhant.com/agents/katerynahamanets" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#A09488;text-decoration:none;">Serhant</a></div><div class="flinks"><a href="https://serhant.com/agents/katerynahamanets" target="_blank">Serhant</a></div></footer>
+</div>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<div id="page-about" class="page">
+
+  <!-- HERO: full-body photo LEFT + bio text RIGHT -->
+  <div style="display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - var(--nh));border-bottom:0.5px solid var(--mid);">
+
+    <!-- Photo side -->
+    <div class="about-photo" style="position:sticky;top:var(--nh);height:calc(100vh - var(--nh));align-self:start;overflow:hidden;background:var(--lt);">
+      <img src="media/photo-d7ef4b9b.jpg" alt="Kateryna Hamanets"
+           style="width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;"/>
+    </div>
+
+    <!-- Text side -->
+    <div style="padding:72px 60px;display:flex;flex-direction:column;justify-content:center;background:var(--cd);">
+      <div style="font-size:10px;letter-spacing:0.26em;text-transform:uppercase;color:var(--gold-d);margin-bottom:20px;">Licensed Real Estate Salesperson · Serhant</div>
+      <h1 style="font-family:'Playfair Display',serif;font-size:clamp(36px,4vw,58px);font-weight:700;line-height:1.1;color:var(--ink);margin-bottom:8px;">Kateryna<br/><em style="font-style:italic;color:var(--brown);">Hamanets</em></h1>
+      <div style="width:44px;height:1px;background:var(--gold);margin:20px 0;"></div>
+      <p style="font-size:14px;color:var(--brown);line-height:1.85;margin-bottom:14px;">Kateryna Hamanets is a real estate advisor at SERHANT., specializing in residential resales and new development across New York City and South Florida. Licensed in both New York and Florida, she has closed $20 million in sales volume for buyers, sellers and investors.</p>
+      <p style="font-size:14px;color:var(--brown);line-height:1.85;margin-bottom:14px;">With a background in economics, Kateryna looks at every property through a market and investment lens, pairing financial analysis with sharp negotiation so clients understand value and decide with confidence.</p>
+      <p style="font-size:14px;color:var(--brown);line-height:1.85;margin-bottom:32px;">Clients know her for responsiveness, discretion and transparency, and for relationships that last well beyond the closing.</p>
+      <!-- Key achievements -->
+      <div style="border:0.5px solid var(--mid);padding:24px 28px;margin-bottom:32px;background:var(--lt);">
+        <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--taupe);margin-bottom:16px;">Selected experience</div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:flex-start;gap:12px;"><div style="width:4px;height:4px;border-radius:50%;background:var(--gold);margin-top:7px;flex-shrink:0;"></div><span style="font-size:13px;color:var(--brown);line-height:1.7;"><strong style="color:var(--ink);font-weight:500;">324 Pearl Street — The Seaport:</strong> Contributed to the full sellout of a significant residential conversion in Manhattan&rsquo;s historic Seaport.</span></div>
+          <div style="display:flex;align-items:flex-start;gap:12px;"><div style="width:4px;height:4px;border-radius:50%;background:var(--gold);margin-top:7px;flex-shrink:0;"></div><span style="font-size:13px;color:var(--brown);line-height:1.7;"><strong style="color:var(--ink);font-weight:500;">229 Withers Street | Williamsburg</strong><br/>Represented a 14-residence boutique condominium development with $20 million in total inventory as part of the sales team.</span></div>
+          <div style="display:flex;align-items:flex-start;gap:12px;"><div style="width:4px;height:4px;border-radius:50%;background:var(--gold);margin-top:7px;flex-shrink:0;"></div><span style="font-size:13px;color:var(--brown);line-height:1.7;"><strong style="color:var(--ink);font-weight:500;">The Lewis Steel Building | Williamsburg</strong><br/>Represented one of Williamsburg&rsquo;s signature loft residences as part of the leasing team.</span></div>
+          <div style="display:flex;align-items:flex-start;gap:12px;"><div style="width:4px;height:4px;border-radius:50%;background:var(--gold);margin-top:7px;flex-shrink:0;"></div><span style="font-size:13px;color:var(--brown);line-height:1.7;"><strong style="color:var(--ink);font-weight:500;">South Florida:</strong> Represents buyers and investors expanding in the Miami luxury market.</span></div>
+        </div>
+      </div>
+
+      <!-- Tagline -->
+      <div style="font-family:'Playfair Display',serif;font-size:17px;font-weight:400;color:var(--gd);letter-spacing:0.06em;margin-bottom:24px;font-style:italic;">Global Perspective. Local Precision.</div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px;">
+        <span style="font-size:10px;letter-spacing:0.09em;text-transform:uppercase;padding:6px 14px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);">Luxury Sales &amp; Rentals</span>
+        <span style="font-size:10px;letter-spacing:0.09em;text-transform:uppercase;padding:6px 14px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);">New Development</span>
+        <span style="font-size:10px;letter-spacing:0.09em;text-transform:uppercase;padding:6px 14px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);">Real Estate Investments</span>
+        <span style="font-size:10px;letter-spacing:0.09em;text-transform:uppercase;padding:6px 14px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);">Pricing &amp; Negotiation</span>
+        <span style="font-size:10px;letter-spacing:0.09em;text-transform:uppercase;padding:6px 14px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);">International Relocation</span>
+        <span style="font-size:10px;letter-spacing:0.09em;text-transform:uppercase;padding:6px 14px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);">First-Time Buyers</span>
+        <span style="font-size:10px;letter-spacing:0.09em;text-transform:uppercase;padding:6px 14px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);">Licensed in NY &amp; FL</span>
+        <span style="font-size:10px;letter-spacing:0.09em;text-transform:uppercase;padding:6px 14px;border:0.5px solid var(--mid);border-radius:20px;color:var(--brown);">As seen on Netflix</span>
+      </div>
+
+      <div style="display:flex;gap:12px;">
+        <button class="bdark" onclick="sp('connect')" style="flex:1;">Let&rsquo;s connect</button>
+        <a href="https://serhant.com/agents/katerynahamanets" target="_blank" class="bgold" style="flex:1;text-align:center;text-decoration:none;">Serhant profile &rarr;</a>
+      </div>
+
+      <!-- Let's connect (contact links) -->
+      <div class="lc">
+        <div class="lc-t">Let&rsquo;s connect</div>
+        <a class="lc-row" href="mailto:kath@serhant.com">
+          <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>
+          <span class="lc-l">Email</span><span class="lc-v">kath@serhant.com</span></a>
+        <a class="lc-row" href="https://www.instagram.com/katerynahamanets/" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+          <span class="lc-l">Instagram</span><span class="lc-v">@katerynahamanets</span></a>
+        <a class="lc-row" id="lc-linkedin" href="https://www.linkedin.com/in/kateryna-hamanets-4340331a8/" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10.5V17M8 7.2v.1M12 17v-3.6c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V17M12 10.5V17"/></svg>
+          <span class="lc-l">LinkedIn</span><span class="lc-v">Kateryna Hamanets</span></a>
+      </div>
+
+    </div>
+  </div>
+
+  
+  <footer>
+    <div class="flogo"><span style="font-family:'Playfair Display',serif;letter-spacing:0.04em;font-weight:500;">Kateryna Hamanets</span> <span style="color:var(--warm);margin:0 6px;">|</span> <a href="https://serhant.com/agents/katerynahamanets" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--taupe);text-decoration:none;">Serhant</a></div>
+    <div class="flinks"><a href="https://serhant.com/agents/katerynahamanets" target="_blank">Serhant</a><a class="ic-link" href="https://www.instagram.com/katerynahamanets/" target="_blank"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg><span>@katerynahamanets</span></a><a class="ic-link" href="https://www.linkedin.com/in/kateryna-hamanets-4340331a8/" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10.5V17M8 7.2v.1M12 17v-3.6c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V17M12 10.5V17"/></svg><span>Kateryna Hamanets</span></a><a class="ic-link" href="tel:+12128589502"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a12 12 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg><span>+1 (212) 858-9502</span></a><a class="ic-link" href="mailto:kath@serhant.com"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><span>kath@serhant.com</span></a></div>
+  </footer>
+  <div class="flegal">&copy; 2025 Kateryna Hamanets &middot; Licensed Real Estate Salesperson &middot; Serhant &middot; LIC# 10401385643</div>
+</div>
+
+<!-- ══════════════ CONNECT ══════════════ -->
+<div id="page-connect" class="page">
+  <div class="q-head">
+    <div class="q-eye">Let&rsquo;s connect</div>
+    <h1>Tell me <em>about you</em></h1>
+    <p>A few quick questions so I can come back to you with real options, not a generic reply.</p>
+  </div>
+  <div class="q-grid">
+    <div class="q-photo"><img src="media/photo-d7ef4b9b.jpg" alt="Kateryna Hamanets"/></div>
+    <form class="q-form" id="qform" onsubmit="submitCon(event)">
+      <div class="q-block">
+        <div class="q-q">what is your name?</div>
+        <div class="q-row">
+          <div><label class="q-l">First name <span>(required)</span></label><input class="q-in" id="q-first" required/></div>
+          <div><label class="q-l">Last name <span>(required)</span></label><input class="q-in" id="q-last" required/></div>
+        </div>
+      </div>
+      <div class="q-block">
+        <div class="q-q">what is your plan? <span>(required)</span></div>
+        <div class="q-radios">
+          <label class="q-r"><input type="radio" name="plan" value="sell" required/><span>I want to sell my home</span></label>
+          <label class="q-r"><input type="radio" name="plan" value="landlord"/><span>I want to rent out my apartment</span></label>
+          <label class="q-r"><input type="radio" name="plan" value="rent"/><span>I&rsquo;m looking for a rental to live in</span></label>
+          <label class="q-r"><input type="radio" name="plan" value="buy"/><span>I want to buy a home</span></label>
+          <label class="q-r"><input type="radio" name="plan" value="invest"/><span>I want to invest</span></label>
+        </div>
+      </div>
+      <div class="q-block">
+        <div class="q-q" id="q-bed-q">how many bedrooms?</div>
+        <select class="q-in" id="q-beds"><option value="">Select an option</option><option>Studio</option><option>1 bedroom</option><option>2 bedrooms</option><option>3 bedrooms</option><option>4+ bedrooms</option></select>
+      </div>
+      <div class="q-block">
+        <div class="q-q" id="q-where-q">what exactly are you searching for?</div>
+        <label class="q-l" id="q-where-l">in what neighborhood would you like to live?</label>
+        <input class="q-in" id="q-where" placeholder="e.g. West Village, Williamsburg, Miami Beach"/>
+        <div class="q-row" style="margin-top:16px;">
+          <div><label class="q-l" id="q-budget-l">what is your budget?</label><input class="q-in" id="q-budget" placeholder="e.g. $4,500/mo or $1.2M"/></div>
+          <div><label class="q-l">when would you like to move?</label>
+            <select class="q-in" id="q-time"><option value="">Select an option</option><option>As soon as possible</option><option>Within 1&ndash;3 months</option><option>Within 3&ndash;6 months</option><option>6+ months</option><option>Just exploring</option></select></div>
+        </div>
+      </div>
+      <div class="q-block">
+        <div class="q-q">how can I reach you?</div>
+        <div class="q-row">
+          <div><label class="q-l">Email <span>(required)</span></label><input class="q-in" type="email" id="q-email" required/></div>
+          <div><label class="q-l">Phone</label><input class="q-in" type="tel" id="q-phone"/></div>
+        </div>
+      </div>
+      <div class="q-block">
+        <div class="q-q">anything else I should know?</div>
+        <textarea class="q-in q-ta" id="q-msg" placeholder="Must-haves, pets, outdoor space, school district..."></textarea>
+      </div>
+      <button class="q-send" type="submit">Send</button>
+      <div class="ok" id="con-ok">Thank you &mdash; your email app should open with your answers ready to send. I&rsquo;ll reply within 24 hours.</div>
+      <div class="q-contact">
+        <a class="ic-link" href="tel:+12128589502"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a12 12 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg><span>+1 (212) 858-9502</span></a>
+        <a class="ic-link" href="mailto:kath@serhant.com"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><span>kath@serhant.com</span></a>
+        <a class="ic-link" href="https://www.instagram.com/katerynahamanets/" target="_blank"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg><span>@katerynahamanets</span></a>
+        <a class="ic-link" href="https://www.linkedin.com/in/kateryna-hamanets-4340331a8/" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10.5V17M8 7.2v.1M12 17v-3.6c0-1.6 1-2.6 2.3-2.6s2.2.9 2.2 2.6V17M12 10.5V17"/></svg><span>Kateryna Hamanets</span></a>
+        <span>372 West Broadway, New York, NY 10012</span>
+      </div>
+    </form>
+  </div>
+  <footer>
+    <div class="flogo"><span style="font-family:'Playfair Display',serif;letter-spacing:0.04em;font-weight:500;">Kateryna Hamanets</span> <span style="color:#D0CAC0;margin:0 6px;">|</span> <a href="https://serhant.com/agents/katerynahamanets" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#A09488;text-decoration:none;">Serhant</a></div>
+    <div class="flinks">
+      <a href="https://serhant.com/agents/katerynahamanets" target="_blank">Serhant</a>
+      <a class="ic-link" href="tel:+12128589502"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a12 12 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg><span>+1 (212) 858-9502</span></a>
+    </div>
+  </footer>
+  <div class="flegal">&copy; 2025 Kateryna Hamanets &middot; Licensed Real Estate Salesperson &middot; Serhant &middot; LIC# 10401385643</div>
+</div>
+
+<!-- ══════════════ RESOURCES ══════════════ -->
+<div id="page-resources" class="page">
+
+  <div class="res-hero">
+    <div style="font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:var(--taupe);margin-bottom:20px;">Client tools</div>
+    <h1>Buyer resources for your<br/><em>real estate journey</em></h1>
+    <p>Free tools and guides to help you make smarter decisions — whether you're buying, investing, or building equity in NYC.</p>
+  </div>
+
+  <div class="res-tabs">
+    <button class="res-tab active" onclick="showTab('mortgage')">Mortgage Calculator</button>
+    <button class="res-tab" onclick="showTab('hoods')">Neighborhood Guides</button>
+    <button class="res-tab" onclick="showTab('costs')">NYC Buyer Cost Estimator</button>
+    <button class="res-tab" onclick="showTab('invest')">Investment Guide</button>
+  </div>
+
+  <!-- ── TAB 1: MORTGAGE CALCULATOR ── -->
+  <div id="tab-mortgage" class="res-panel active">
+    <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--taupe);margin-bottom:8px;">Tool 01</div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:300;color:var(--ink);margin-bottom:6px;">Mortgage Calculator</h2>
+    <p style="font-size:13px;color:var(--brown);margin-bottom:40px;line-height:1.7;">Estimate your monthly payment instantly. Adjust the values to explore different scenarios.</p>
+    <div class="calc-wrap">
+      <div class="calc-inputs">
+        <div>
+          <label class="calc-label">Home price</label>
+          <input class="calc-input" type="number" id="m-price" value="1500000" min="100000" step="50000" oninput="calcMortgage()"/>
+        </div>
+        <div>
+          <label class="calc-label">Down payment — <span id="m-dp-pct">20%</span></label>
+          <input class="calc-range" type="range" id="m-dp" min="5" max="50" value="20" step="1" oninput="document.getElementById('m-dp-pct').textContent=this.value+'%';calcMortgage()"/>
+          <div style="display:flex;justify-content:space-between;margin-top:4px;">
+            <span style="font-size:10px;color:var(--taupe);">5%</span>
+            <span style="font-size:11px;color:var(--brown);" id="m-dp-amt">$300,000</span>
+            <span style="font-size:10px;color:var(--taupe);">50%</span>
+          </div>
+        </div>
+        <div>
+          <label class="calc-label">Interest rate — <span id="m-rate-val">7.0%</span></label>
+          <input class="calc-range" type="range" id="m-rate" min="4" max="12" value="7" step="0.1" oninput="document.getElementById('m-rate-val').textContent=parseFloat(this.value).toFixed(1)+'%';calcMortgage()"/>
+          <div style="display:flex;justify-content:space-between;margin-top:4px;">
+            <span style="font-size:10px;color:var(--taupe);">4%</span>
+            <span style="font-size:10px;color:var(--taupe);">12%</span>
+          </div>
+        </div>
+        <div>
+          <label class="calc-label">Loan term</label>
+          <select class="calc-select" id="m-term" onchange="calcMortgage()">
+            <option value="30">30 years</option>
+            <option value="20">20 years</option>
+            <option value="15">15 years</option>
+            <option value="10">10 years</option>
+          </select>
+        </div>
+        <div>
+          <label class="calc-label">Property type</label>
+          <select class="calc-select" id="m-type" onchange="calcMortgage()">
+            <option value="condo">Condo</option>
+            <option value="coop">Co-op</option>
+            <option value="townhouse">Townhouse</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-results">
+        <div class="calc-result-main" id="m-monthly">$0</div>
+        <div class="calc-result-label">Est. monthly payment</div>
+        <div class="calc-result-row"><span class="calc-result-key">Principal & interest</span><span class="calc-result-val" id="m-pi">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key">Property tax (est.)</span><span class="calc-result-val" id="m-tax">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key">Common charges (est.)</span><span class="calc-result-val" id="m-cc">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key">Loan amount</span><span class="calc-result-val" id="m-loan">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key">Total interest paid</span><span class="calc-result-val" id="m-total-int">—</span></div>
+        <div class="calc-result-note">Estimates only. Actual payments vary based on lender, credit score, and building financials. Contact Kateryna for a lender referral.</div>
+        <button class="calc-cta" onclick="sp('connect')">Talk to Kateryna about financing →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── TAB 2: NYC BUYER COST ESTIMATOR ── -->
+  <div id="tab-costs" class="res-panel">
+    <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--taupe);margin-bottom:8px;">Tool 02</div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:300;color:var(--ink);margin-bottom:6px;">NYC Buyer Cost Estimator</h2>
+    <p style="font-size:13px;color:var(--brown);margin-bottom:40px;line-height:1.7;">NYC has costs most buyers don't see coming. Get a full picture of what you'll actually pay at closing.</p>
+    <div class="calc-wrap">
+      <div class="calc-inputs">
+        <div>
+          <label class="calc-label">Purchase price</label>
+          <input class="calc-input" type="number" id="c-price" value="2000000" min="100000" step="50000" oninput="calcCosts()"/>
+        </div>
+        <div>
+          <label class="calc-label">Property type</label>
+          <select class="calc-select" id="c-type" onchange="calcCosts()">
+            <option value="condo">Condo (new dev or resale)</option>
+            <option value="coop">Co-op</option>
+            <option value="townhouse">Townhouse / Multi-family</option>
+          </select>
+        </div>
+        <div>
+          <label class="calc-label">Is this a new development?</label>
+          <select class="calc-select" id="c-newdev" onchange="calcCosts()">
+            <option value="no">No — resale</option>
+            <option value="yes">Yes — new development</option>
+          </select>
+        </div>
+        <div>
+          <label class="calc-label">Will you finance? (mortgage)</label>
+          <select class="calc-select" id="c-finance" onchange="calcCosts()">
+            <option value="yes">Yes — taking a mortgage</option>
+            <option value="no">No — all cash</option>
+          </select>
+        </div>
+        <div>
+          <label class="calc-label">Down payment</label>
+          <input class="calc-range" type="range" id="c-dp" min="10" max="50" value="20" step="5" oninput="document.getElementById('c-dp-val').textContent=this.value+'%';calcCosts()"/>
+          <div style="display:flex;justify-content:space-between;margin-top:4px;">
+            <span style="font-size:10px;color:var(--taupe);">10%</span>
+            <span style="font-size:11px;color:var(--brown);" id="c-dp-val">20%</span>
+            <span style="font-size:10px;color:var(--taupe);">50%</span>
+          </div>
+        </div>
+      </div>
+      <div class="calc-results">
+        <div class="calc-result-main" id="c-total">$0</div>
+        <div class="calc-result-label">Estimated total closing costs</div>
+        <div class="calc-result-row"><span class="calc-result-key">Mansion tax</span><span class="calc-result-val" id="c-mansion">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key">NYC transfer tax</span><span class="calc-result-val" id="c-transfer">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key">Attorney fees</span><span class="calc-result-val" id="c-attorney">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key">Title insurance</span><span class="calc-result-val" id="c-title">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key">Mortgage recording tax</span><span class="calc-result-val" id="c-mrt">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key">Bank fees (est.)</span><span class="calc-result-val" id="c-bank">—</span></div>
+        <div class="calc-result-row" style="border-top:0.5px solid rgba(240,238,233,.2);margin-top:4px;padding-top:14px;"><span class="calc-result-key" style="color:var(--cd);">Down payment</span><span class="calc-result-val" style="color:var(--gold);" id="c-downpmt">—</span></div>
+        <div class="calc-result-row"><span class="calc-result-key" style="color:var(--cd);">Total cash needed</span><span class="calc-result-val" style="color:var(--gold);font-size:18px;" id="c-cash">—</span></div>
+        <div class="calc-result-note">NYC-specific estimates. New development may include additional sponsor attorney fees. Co-op boards may require 20–30% down. Always verify with your attorney.</div>
+        <button class="calc-cta" onclick="sp('connect')">Get an accurate breakdown →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── NEIGHBORHOOD GUIDES ── -->
+  <div id="tab-hoods" class="res-panel">
+    <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--taupe);margin-bottom:8px;">Buyer resources</div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:300;color:var(--ink);margin-bottom:6px;">Neighborhood Guides</h2>
+    <p style="font-size:13px;color:var(--brown);margin-bottom:20px;line-height:1.7;max-width:620px;">Where to live in NYC and South Florida: the feel of each area, the kind of homes you&rsquo;ll find, and who it suits best.</p>
+    <div class="hood-links">
+      <a onclick="sg('buyer')">Buyer&rsquo;s Guide &rarr;</a><a onclick="sg('seller')">Seller&rsquo;s Guide &rarr;</a><a onclick="sg('renter')">Renter&rsquo;s Guide &rarr;</a><a href="https://serhant.com/condo-coop-guide" target="_blank">Condo vs. Co-op (Serhant) &rarr;</a>
+    </div>
+    <div class="hood-grid">
+      <div class="hood">
+        <div class="hood-area">Manhattan</div>
+        <div class="hood-name">Tribeca</div>
+        <p class="hood-desc">Cobblestone streets, converted warehouse lofts and some of the city&rsquo;s most private full-service condos.</p>
+        <div class="hood-row"><span>Homes</span>Wide loft layouts, new development, top-rated schools</div>
+        <div class="hood-row"><span>Best for</span>Families and buyers who want space and privacy downtown</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Tribeca &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Manhattan</div>
+        <div class="hood-name">West Village</div>
+        <p class="hood-desc">Tree-lined blocks, townhouses and prewar co-ops with a true neighborhood feel.</p>
+        <div class="hood-row"><span>Homes</span>Townhouses, boutique co-ops, limited inventory</div>
+        <div class="hood-row"><span>Best for</span>Buyers who value charm and walkability; move fast when the right home appears</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about West Village &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Manhattan</div>
+        <div class="hood-name">SoHo</div>
+        <p class="hood-desc">Cast-iron lofts above world-class shopping and galleries.</p>
+        <div class="hood-row"><span>Homes</span>Loft co-ops and condos, high ceilings, open plans</div>
+        <div class="hood-row"><span>Best for</span>Creatives and buyers who want volume and character</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about SoHo &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Manhattan</div>
+        <div class="hood-name">Chelsea</div>
+        <p class="hood-desc">Art galleries, the High Line and Hudson River Park, with a mix of new glass towers and classic walk-ups.</p>
+        <div class="hood-row"><span>Homes</span>New development condos, prewar co-ops</div>
+        <div class="hood-row"><span>Best for</span>Buyers who want amenities and west-side green space</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Chelsea &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Manhattan</div>
+        <div class="hood-name">Upper East Side</div>
+        <p class="hood-desc">Classic prewar elegance between Central Park and the East River, with some of the city&rsquo;s best schools.</p>
+        <div class="hood-row"><span>Homes</span>Prewar co-ops, white-glove buildings, townhouses</div>
+        <div class="hood-row"><span>Best for</span>Families and buyers seeking long-term value; expect co-op board review</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Upper East Side &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Manhattan</div>
+        <div class="hood-name">Upper West Side</div>
+        <p class="hood-desc">Riverside and Central Park on either side, cultural institutions and relaxed residential streets.</p>
+        <div class="hood-row"><span>Homes</span>Prewar co-ops, brownstones, condo conversions</div>
+        <div class="hood-row"><span>Best for</span>Families and buyers who want more space per dollar in Manhattan</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Upper West Side &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Manhattan</div>
+        <div class="hood-name">Financial District &amp; Seaport</div>
+        <p class="hood-desc">Historic streets, waterfront views and some of Manhattan&rsquo;s best-value new condos, with excellent transit.</p>
+        <div class="hood-row"><span>Homes</span>Condo conversions, full-amenity rentals</div>
+        <div class="hood-row"><span>Best for</span>First-time buyers, investors and commuters</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Financial District &amp; Seaport &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Brooklyn</div>
+        <div class="hood-name">Williamsburg</div>
+        <p class="hood-desc">Waterfront towers, converted lofts and a buzzing dining and nightlife scene one stop from Manhattan.</p>
+        <div class="hood-row"><span>Homes</span>New development condos, lofts, boutique buildings</div>
+        <div class="hood-row"><span>Best for</span>Buyers and investors who want lifestyle and strong rental demand</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Williamsburg &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Brooklyn</div>
+        <div class="hood-name">Brooklyn Heights</div>
+        <p class="hood-desc">Landmarked brownstone blocks and the Promenade&rsquo;s skyline views, minutes from downtown Manhattan.</p>
+        <div class="hood-row"><span>Homes</span>Brownstones, prewar co-ops, limited inventory</div>
+        <div class="hood-row"><span>Best for</span>Buyers who want quiet, historic streets with an easy commute</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Brooklyn Heights &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Brooklyn</div>
+        <div class="hood-name">DUMBO</div>
+        <p class="hood-desc">Cobblestones under the bridges, converted warehouses and Brooklyn Bridge Park on the doorstep.</p>
+        <div class="hood-row"><span>Homes</span>Loft condos, luxury waterfront new development</div>
+        <div class="hood-row"><span>Best for</span>Buyers who want views, design and park access</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about DUMBO &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">Brooklyn</div>
+        <div class="hood-name">Park Slope</div>
+        <p class="hood-desc">Brownstone-lined streets next to Prospect Park and a strong community feel.</p>
+        <div class="hood-row"><span>Homes</span>Brownstones, condos, co-ops</div>
+        <div class="hood-row"><span>Best for</span>Families who want outdoor space and good schools</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Park Slope &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">South Florida</div>
+        <div class="hood-name">Miami Beach</div>
+        <p class="hood-desc">Oceanfront living, from Art Deco icons to new beachfront towers.</p>
+        <div class="hood-row"><span>Homes</span>Oceanfront condos, waterfront homes</div>
+        <div class="hood-row"><span>Best for</span>Second-home buyers, relocations and investors</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Miami Beach &rarr;</a>
+      </div>
+      <div class="hood">
+        <div class="hood-area">South Florida</div>
+        <div class="hood-name">Brickell</div>
+        <p class="hood-desc">Miami&rsquo;s financial district: high-rise living, bay views and a walkable urban core.</p>
+        <div class="hood-row"><span>Homes</span>Full-service condo towers, new development</div>
+        <div class="hood-row"><span>Best for</span>Professionals, investors and buyers moving from New York</div>
+        <a class="hood-cta" onclick="sc('buy')">Ask Kateryna about Brickell &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── TAB 3: INVESTMENT GUIDE ── -->
+  <div id="tab-invest" class="res-panel">
+    <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--taupe);margin-bottom:8px;">Guide 03</div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:300;color:var(--ink);margin-bottom:6px;">How to Start Investing<br/>in NYC Real Estate</h2>
+    <p style="font-size:13px;color:var(--brown);margin-bottom:48px;line-height:1.7;max-width:620px;">A practical, honest guide to building equity and generating returns through New York City real estate — from first purchase to portfolio growth.</p>
+
+    <div class="invest-grid">
+      <div class="invest-card">
+        <div class="invest-num">01</div>
+        <div class="invest-title">Understand the NYC market</div>
+        <div class="invest-text">
+          <p>NYC real estate is unlike any other city. The market is divided between co-ops, condos, and townhouses — each with different rules, costs, and investment potential.</p>
+          <ul>
+            <li><strong>Condos</strong> — easier to rent out, higher price per sq ft, better for investors</li>
+            <li><strong>Co-ops</strong> — lower entry price, board approval required, subletting often restricted</li>
+            <li><strong>Townhouses</strong> — highest upside, multi-family income potential, significant capital required</li>
+          </ul>
+          <div class="invest-tip"><p>For investment purposes, condos and new developments offer the most flexibility. Co-ops can offer value but require board approval to sublet.</p></div>
+        </div>
+      </div>
+
+      <div class="invest-card">
+        <div class="invest-num">02</div>
+        <div class="invest-title">Define your investment strategy</div>
+        <div class="invest-text">
+          <p>There are three main strategies for NYC real estate investors:</p>
+          <ul>
+            <li><strong>Buy & hold</strong> — purchase, rent out, build long-term equity as values appreciate</li>
+            <li><strong>Value-add</strong> — buy underpriced property, renovate, refinance or sell at a premium</li>
+            <li><strong>New development</strong> — buy pre-construction at lower prices, sell or rent at delivery</li>
+          </ul>
+          <div class="invest-tip"><p>Most first-time investors in NYC start with buy & hold in emerging neighborhoods — Williamsburg, Astoria, and the Financial District have all delivered strong returns.</p></div>
+        </div>
+      </div>
+
+      <div class="invest-card">
+        <div class="invest-num">03</div>
+        <div class="invest-title">Know your numbers</div>
+        <div class="invest-text">
+          <p>Before making any offer, you need to understand the core metrics:</p>
+          <ul>
+            <li><strong>Cap rate</strong> — annual net income ÷ purchase price. NYC averages 3–5%</li>
+            <li><strong>Cash-on-cash return</strong> — annual cash flow ÷ total cash invested</li>
+            <li><strong>GRM</strong> — purchase price ÷ annual gross rent. Lower is better</li>
+            <li><strong>Equity growth</strong> — NYC has appreciated ~6% annually over 20 years</li>
+          </ul>
+          <div class="invest-tip"><p>In NYC, appreciation is often the biggest return driver — not rental yield. A 3% cap rate property can deliver 10%+ total returns through price appreciation.</p></div>
+        </div>
+      </div>
+
+      <div class="invest-card">
+        <div class="invest-num">04</div>
+        <div class="invest-title">Build equity over time</div>
+        <div class="invest-text">
+          <p>Every mortgage payment builds equity in two ways — principal paydown and appreciation. Here's how a typical NYC investment looks:</p>
+          <ul>
+            <li>Buy a $1.2M condo with 25% down ($300K)</li>
+            <li>Rent it for $5,500/mo — covers mortgage + costs</li>
+            <li>At 5% annual appreciation, worth ~$1.5M in 5 years</li>
+            <li>Equity grows from $300K → $600K+ in 5 years</li>
+          </ul>
+          <div class="invest-tip"><p>The 1031 exchange allows you to sell an investment property and roll the gains into a larger one — tax-deferred. This is how serious portfolios are built.</p></div>
+        </div>
+      </div>
+
+      <div class="invest-card">
+        <div class="invest-num">05</div>
+        <div class="invest-title">NYC-specific costs to know</div>
+        <div class="invest-text">
+          <p>NYC has unique costs that affect your returns:</p>
+          <ul>
+            <li><strong>Mansion tax</strong> — 1–3.9% on purchases over $1M</li>
+            <li><strong>Mortgage recording tax</strong> — 1.8–1.925% of loan amount</li>
+            <li><strong>Common charges</strong> — $800–$3,000+/mo depending on building</li>
+            <li><strong>Property tax</strong> — varies significantly by property type and location</li>
+            <li><strong>Flip tax</strong> — some co-ops charge 1–3% of sale price on exit</li>
+          </ul>
+          <div class="invest-tip"><p>Always factor in carrying costs (common charges + tax + insurance) when calculating your cash flow. Many first-time investors underestimate these.</p></div>
+        </div>
+      </div>
+
+      <div class="invest-card" style="background:var(--ink);">
+        <div class="invest-num" style="color:rgba(200,168,122,.2);">06</div>
+        <div class="invest-title" style="color:var(--cd);">Ready to start?</div>
+        <div class="invest-text" style="color:rgba(240,238,233,.65);">
+          <p>The best investment is one that fits your financial goals, timeline, and risk tolerance. I work with first-time buyers and seasoned investors to identify the right opportunities in NYC.</p>
+          <p style="margin-top:12px;">I speak English, Ukrainian, and Russian — let's find your first or next NYC investment property.</p>
+        </div>
+        <button class="calc-cta" style="margin-top:24px;" onclick="sp('connect')">Schedule a consultation →</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="flogo"><span style="font-family:'Playfair Display',serif;letter-spacing:0.04em;font-weight:500;">Kateryna Hamanets</span> <span style="color:var(--warm);margin:0 6px;">|</span> <a href="https://serhant.com/agents/katerynahamanets" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--taupe);text-decoration:none;">Serhant</a></div>
+    <div class="flinks"><a href="https://serhant.com/agents/katerynahamanets" target="_blank">Serhant</a><a class="ic-link" href="tel:+12128589502"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a12 12 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg><span>+1 (212) 858-9502</span></a></div>
+  </footer>
+</div>
+
+<!-- LIGHTBOX CAROUSEL -->
+<div class="carousel" id="carousel">
+  <button class="cclose" onclick="cc()">&#10005;</button>
+  <button class="carbtn cprev" onclick="cn(-1)">&#8249;</button>
+  <img class="carimg" id="carimg" src="" alt=""/>
+  <button class="carbtn cnext" onclick="cn(1)">&#8250;</button>
+  <div class="cct" id="cct"></div>
+</div>
+
+<script>
+const PH={
+};
+let cL='',cI=0;
+function oc(l,i){cL=l;cI=i;const p=PH[l];document.getElementById('carimg').src=p[i];document.getElementById('cct').textContent=(i+1)+' / '+p.length;document.getElementById('carousel').classList.add('open');document.body.style.overflow='hidden';}
+function cc(){document.getElementById('carousel').classList.remove('open');document.body.style.overflow='';}
+document.getElementById('carousel').addEventListener('click',function(e){if(e.target===this)cc();});
+function cn(d){const p=PH[cL];cI=(cI+d+p.length)%p.length;document.getElementById('carimg').src=p[cI];document.getElementById('cct').textContent=(cI+1)+' / '+p.length;}
+document.addEventListener('keydown',e=>{if(!document.getElementById('carousel').classList.contains('open'))return;if(e.key==='ArrowRight')cn(1);if(e.key==='ArrowLeft')cn(-1);if(e.key==='Escape')cc();});
+function sp(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));const el=document.getElementById('page-'+n);if(el){el.classList.add('active');window.scrollTo(0,0);}cg();}
+function sc(intent){sp('connect');if(intent){const r=document.querySelector('input[name=plan][value='+intent+']');if(r){r.checked=true;qAdapt();}}}
+function qAdapt(){const r=document.querySelector('input[name=plan]:checked');const own=r&&(r.value==='sell'||r.value==='landlord');
+document.getElementById('q-bed-q').textContent=own?'how many bedrooms does it have?':'how many bedrooms?';
+document.getElementById('q-where-q').textContent=own?'tell me about your property':'what exactly are you searching for?';
+document.getElementById('q-where-l').textContent=own?'where is the property? (neighborhood or address)':'in what neighborhood would you like to live?';
+document.getElementById('q-budget-l').textContent=r&&r.value==='sell'?'what price do you have in mind?':r&&r.value==='landlord'?'what rent do you have in mind?':'what is your budget?';}
+document.addEventListener('change',function(e){if(e.target.name==='plan')qAdapt();});
+function selIO(btn){document.querySelectorAll('.io').forEach(b=>b.classList.remove('sel'));btn.classList.add('sel');}
+function sg(t){sp('guides');document.getElementById('guide-list').style.display='none';['buyer','seller','renter'].forEach(g=>{document.getElementById('guide-'+g).style.display=g===t?'block':'none';});}
+function cg(){const gl=document.getElementById('guide-list');if(gl)gl.style.display='';['buyer','seller','renter'].forEach(g=>{const el=document.getElementById('guide-'+g);if(el)el.style.display='none';});}
+function sok(id){document.getElementById(id).style.display='block';}
+function submitCon(ev){ev.preventDefault();const g=id=>document.getElementById(id).value.trim();const r=document.querySelector('input[name=plan]:checked');
+const plan=r?r.parentElement.textContent.trim():'';
+const body=['Name: '+g('q-first')+' '+g('q-last'),'Plan: '+plan,'Bedrooms: '+g('q-beds'),'Neighborhood / property: '+g('q-where'),'Budget / price: '+g('q-budget'),'Timing: '+g('q-time'),'Email: '+g('q-email'),'Phone: '+g('q-phone'),'','Notes: '+g('q-msg')].join('\n');
+window.location.href='mailto:kath@serhant.com?subject='+encodeURIComponent('Website inquiry: '+plan+' ('+g('q-first')+' '+g('q-last')+')')+'&body='+encodeURIComponent(body);
+document.getElementById('con-ok').style.display='block';}
+</script>
+
+<!-- BOOK A CALL POPUP (opens after 10 seconds, once per visit) -->
+<div id="bc-pop" class="bc-wrap" role="dialog" aria-modal="true" aria-labelledby="bc-title">
+  <div class="bc-box">
+    <button class="bc-x" onclick="bcClose()" aria-label="Close">&times;</button>
+    <div class="bc-photo"><img class="bc-img" alt="Kateryna Hamanets"/></div>
+    <div class="bc-body">
+      <div class="bc-eye">Free 15-minute consultation</div>
+      <h3 id="bc-title">Book a call <em>with Kateryna</em></h3>
+      <p>Buying, selling, renting or investing in NYC or South Florida? Tell me a little about you and pick a time that works.</p>
+      <form id="bc-form" onsubmit="bcSubmit(event)">
+        <input class="q-in" id="bc-name" placeholder="Your name *" required/>
+        <input class="q-in" id="bc-email" type="email" placeholder="Email *" required/>
+        <input class="q-in" id="bc-phone" type="tel" placeholder="Phone *" required pattern="[0-9 +.\(\)\-]{7,}" title="Please enter a valid phone number"/>
+        <select class="q-in" id="bc-topic" required><option value="" disabled selected>I&rsquo;m interested in&hellip; *</option><option>Buying</option><option>Selling</option><option>Renting</option><option>Investing</option><option>Relocating to the U.S.</option></select>
+        <button class="q-send" id="bc-btn" type="submit" style="width:100%;">Choose a time &rarr;</button>
+      </form>
+      <div class="bc-done" id="bc-done">Thank you! Taking you to my calendar&hellip;</div>
+    </div>
+  </div>
+</div>
+<script>
+/* ===== SETTINGS: paste your Calendly link here ===== */
+const CALENDLY_URL = 'https://calendly.com/katerynahamanets/30min';
+const NOTIFY_EMAIL = 'kath@serhant.com';
+const NOTIFY_CC = 'katerynahamanets@gmail.com';
+/* ==================================================== */
+(function(){
+  const img=document.querySelector('.bc-img'), src=document.querySelector('.q-photo img');
+  if(img&&src) img.src=src.src;
+  if(!sessionStorage.getItem('bc_seen')) setTimeout(function(){
+    if(document.getElementById('page-connect').classList.contains('active')) return;
+    document.getElementById('bc-pop').classList.add('open'); sessionStorage.setItem('bc_seen','1');
+  },10000);
+})();
+function bcClose(){document.getElementById('bc-pop').classList.remove('open');}
+document.getElementById('bc-pop').addEventListener('click',function(e){if(e.target===this)bcClose();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')bcClose();});
+async function bcSubmit(ev){
+  ev.preventDefault();
+  const g=id=>document.getElementById(id).value.trim();
+  const btn=document.getElementById('bc-btn'); btn.disabled=true; btn.textContent='Sending...';
+  try{
+    await fetch('https://formsubmit.co/ajax/'+NOTIFY_EMAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({_subject:'New call request: '+g('bc-name'),_cc:NOTIFY_CC,_template:'table',_captcha:'false',Name:g('bc-name'),Email:g('bc-email'),Phone:g('bc-phone'),Interest:g('bc-topic'),_replyto:g('bc-email')})});
+  }catch(e){}
+  document.getElementById('bc-form').style.display='none';
+  document.getElementById('bc-done').style.display='block';
+  if(CALENDLY_URL.indexOf('YOUR-LINK')===-1){
+    const u=CALENDLY_URL+(CALENDLY_URL.includes('?')?'&':'?')+'name='+encodeURIComponent(g('bc-name'))+'&email='+encodeURIComponent(g('bc-email'));
+    setTimeout(function(){window.location.href=u;},1200);
+  } else {
+    document.getElementById('bc-done').textContent='Thank you! Kateryna will reach out within 24 hours to set a time.';
+  }
+}
+</script>
+
+<!-- NEWSLETTER POPUP -->
+<div id="newsletter-popup" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(35,30,26,0.72);backdrop-filter:blur(6px);align-items:center;justify-content:center;">
+  <div style="background:#F0EEE9;max-width:420px;width:92%;position:relative;">
+    <div style="height:2px;background:#C8A87A;"></div>
+    <button onclick="closeNewsletter()" style="position:absolute;top:14px;right:18px;background:none;border:none;font-size:18px;color:#A09488;cursor:pointer;" onmouseover="this.style.color='#231E1A'" onmouseout="this.style.color='#A09488'">&#10005;</button>
+    <div style="padding:40px 40px 36px;">
+
+      <div style="font-size:9px;letter-spacing:0.26em;text-transform:uppercase;color:#C8A87A;margin-bottom:14px;">Free market updates</div>
+      <h2 style="font-family:'Playfair Display',serif;font-size:28px;font-weight:300;line-height:1.2;color:#231E1A;margin-bottom:10px;">Stay ahead of<br/>the <em style="font-style:italic;">NYC market</em></h2>
+      <p style="font-size:13px;color:#6B5E53;line-height:1.75;margin-bottom:6px;">Subscribe to my newsletter and receive a <strong style="font-weight:500;color:#231E1A;">10% discount</strong> on your next move with</p>
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px;">
+        <div style="font-family:'Playfair Display',serif;font-size:15px;font-weight:400;color:#231E1A;letter-spacing:0.05em;">Piece of Cake Movers</div>
+        <div style="font-size:9px;letter-spacing:0.1em;padding:3px 10px;border:0.5px solid #C8A87A;color:#8C6D45;">NYC</div>
+      </div>
+
+      <!-- Form — Formspree endpoint, replace YOUR_FORM_ID with your Formspree ID -->
+      <div id="nl-form">
+        <input id="nl-name" type="text" placeholder="Your name" style="width:100%;padding:12px 14px;background:#F7F5F1;border:0.5px solid #D0CAC0;border-radius:1px;font-family:'Raleway',sans-serif;font-size:13px;font-weight:300;color:#231E1A;outline:none;margin-bottom:10px;display:block;" onfocus="this.style.borderColor='#C8A87A'" onblur="this.style.borderColor='#D0CAC0'"/>
+        <input id="nl-email" type="email" placeholder="Your email address" style="width:100%;padding:12px 14px;background:#F7F5F1;border:0.5px solid #D0CAC0;border-radius:1px;font-family:'Raleway',sans-serif;font-size:13px;font-weight:300;color:#231E1A;outline:none;margin-bottom:10px;display:block;" onfocus="this.style.borderColor='#C8A87A'" onblur="this.style.borderColor='#D0CAC0'"/>
+        <button onclick="submitNewsletter()" id="nl-btn" style="width:100%;padding:14px;background:#231E1A;color:#F0EEE9;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;border:none;cursor:pointer;transition:opacity .2s;" onmouseover="this.style.opacity='0.82'" onmouseout="this.style.opacity='1'">Subscribe &amp; get my code &rarr;</button>
+        <div id="nl-error" style="display:none;margin-top:8px;font-size:11px;color:#8C6D45;text-align:center;"></div>
+      </div>
+
+      <!-- Success state -->
+      <div id="nl-success" style="display:none;text-align:center;padding:8px 0;">
+        <div style="font-size:9px;letter-spacing:0.22em;text-transform:uppercase;color:#C8A87A;margin-bottom:14px;">Check your inbox</div>
+        <div style="font-family:'Playfair Display',serif;font-size:42px;font-weight:300;color:#231E1A;letter-spacing:6px;margin-bottom:4px;">KaterynaNYC</div>
+        <div style="font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#A09488;margin-bottom:14px;">Piece of Cake Movers · 10% off</div>
+        <p style="font-size:12px;color:#6B5E53;line-height:1.75;">Your promo code has been sent to your email.<br/>Use it when booking with Piece of Cake Movers.</p>
+        <div style="margin-top:20px;padding-top:16px;border-top:0.5px solid #E5E1D9;">
+          <p style="font-size:11px;color:#A09488;">Welcome to my community &mdash; NYC market insights coming your way.</p>
+        </div>
+      </div>
+
+      <p style="font-size:10px;color:#A09488;margin-top:16px;line-height:1.6;">No spam. Unsubscribe anytime. Your code will be sent to your email instantly.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const SHOW_NEWSLETTER = false; // set to true to show the newsletter popup again
+  if(SHOW_NEWSLETTER && !sessionStorage.getItem('nl_seen')){
+    setTimeout(function(){
+      document.getElementById('newsletter-popup').style.display='flex';
+      sessionStorage.setItem('nl_seen','1');
+    },5000);
+  }
+})();
+
+function closeNewsletter(){
+  document.getElementById('newsletter-popup').style.display='none';
+}
+
+async function submitNewsletter(){
+  const name = document.getElementById('nl-name').value.trim();
+  const email = document.getElementById('nl-email').value.trim();
+  const errEl = document.getElementById('nl-error');
+  const btn = document.getElementById('nl-btn');
+
+  if(!email){ errEl.textContent='Please enter your email.'; errEl.style.display='block'; return; }
+  errEl.style.display='none';
+
+  btn.textContent='Sending...';
+  btn.style.opacity='0.6';
+  btn.disabled=true;
+
+  try {
+    // Send to Formspree — replace xyzabc12 with your real Formspree form ID
+    // Sign up free at formspree.io, create a form, copy the ID
+    const res = await fetch('https://formspree.io/f/xyzabc12', {
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body: JSON.stringify({
+        name: name || 'Subscriber',
+        email: email,
+        _subject: 'Your 10% Piece of Cake Movers code — KaterynaNYC',
+        message: 'Hi ' + (name || 'there') + `,
+
+Thank you for subscribing to my NYC market updates!
+
+Here is your exclusive 10% discount code for Piece of Cake Movers:
+
+Promo code: KaterynaNYC
+
+Simply use this code when booking your next move with Piece of Cake Movers in NYC.
+
+I look forward to keeping you updated on the NYC market.
+
+Warm regards,
+Kateryna Hamanets
+Licensed Real Estate Salesperson | Serhant
++1 (212) 858-9502
+kath@serhant.com`,
+        _replyto: email
+      })
+    });
+
+    if(res.ok){
+      document.getElementById('nl-form').style.display='none';
+      document.getElementById('nl-success').style.display='block';
+    } else {
+      // Show code anyway even if email fails
+      document.getElementById('nl-form').style.display='none';
+      document.getElementById('nl-success').style.display='block';
+    }
+  } catch(e){
+    // Still show the code
+    document.getElementById('nl-form').style.display='none';
+    document.getElementById('nl-success').style.display='block';
+  }
+}
+
+document.getElementById('newsletter-popup').addEventListener('click',function(e){
+  if(e.target===this)closeNewsletter();
+});
+</script>
+
+
+<script>
+// Video autoplay fix
+(function(){
+  const v = document.getElementById('hero-video');
+  if(!v) return;
+  v.muted = true;
+  v.load();
+  function tryPlay(){
+    const p = v.play();
+    if(p !== undefined){
+      p.catch(function(){
+        setTimeout(tryPlay, 500);
+      });
+    }
+  }
+  // Try immediately
+  tryPlay();
+  // Also try on any user interaction
+  document.addEventListener('touchstart', function(){ tryPlay(); }, {once:true});
+  document.addEventListener('click', function(){ tryPlay(); }, {once:true});
+  document.addEventListener('scroll', function(){ tryPlay(); }, {once:true});
+  // Try on visibility change
+  document.addEventListener('visibilitychange', function(){
+    if(!document.hidden) tryPlay();
+  });
+})();
+</script>
+
+<script>
+/* ── TAB SWITCHING ── */
+function showTab(id){
+  document.querySelectorAll('.res-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.res-panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  event.target.classList.add('active');
+}
+
+/* ── MORTGAGE CALCULATOR ── */
+function fmt(n){return '$'+Math.round(n).toLocaleString();}
+
+function calcMortgage(){
+  const price  = parseFloat(document.getElementById('m-price').value)||0;
+  const dpPct  = parseFloat(document.getElementById('m-dp').value)||20;
+  const rate   = parseFloat(document.getElementById('m-rate').value)||7;
+  const years  = parseInt(document.getElementById('m-term').value)||30;
+  const type   = document.getElementById('m-type').value;
+
+  const dp     = price * dpPct/100;
+  const loan   = price - dp;
+  const r      = rate/100/12;
+  const n      = years*12;
+  const pi     = r===0 ? loan/n : loan*(r*Math.pow(1+r,n))/(Math.pow(1+r,n)-1);
+  const totalInt = pi*n - loan;
+  const tax    = price * 0.0125 / 12;  // ~1.25% annual NYC est.
+  const cc     = type==='coop'?800:type==='condo'?1200:600;
+  const monthly= pi + tax + cc;
+
+  document.getElementById('m-dp-amt').textContent = fmt(dp);
+  document.getElementById('m-monthly').textContent = fmt(monthly);
+  document.getElementById('m-pi').textContent      = fmt(pi);
+  document.getElementById('m-tax').textContent     = fmt(tax)+'/mo';
+  document.getElementById('m-cc').textContent      = fmt(cc)+'/mo (est.)';
+  document.getElementById('m-loan').textContent    = fmt(loan);
+  document.getElementById('m-total-int').textContent = fmt(totalInt);
+}
+calcMortgage();
+
+/* ── NYC BUYER COST ESTIMATOR ── */
+function calcCosts(){
+  const price   = parseFloat(document.getElementById('c-price').value)||0;
+  const type    = document.getElementById('c-type').value;
+  const newdev  = document.getElementById('c-newdev').value;
+  const finance = document.getElementById('c-finance').value;
+  const dpPct   = parseFloat(document.getElementById('c-dp').value)||20;
+  const dp      = price * dpPct/100;
+  const loan    = price - dp;
+
+  // Mansion tax (NYC) — tiered
+  let mansion = 0;
+  if(price>=1000000)  mansion = price*0.01;
+  if(price>=2000000)  mansion = price*0.0125;
+  if(price>=3000000)  mansion = price*0.015;
+  if(price>=5000000)  mansion = price*0.0225;
+  if(price>=10000000) mansion = price*0.0325;
+  if(price>=15000000) mansion = price*0.035;
+  if(price>=20000000) mansion = price*0.039;
+
+  // NYC/NYS transfer tax (paid by seller on resale, buyer on new dev)
+  const transfer = newdev==='yes' ? (price<=500000 ? price*0.014 : price*0.01825) : 0;
+
+  // Attorney fees
+  const attorney = type==='coop' ? 3500 : 4500;
+
+  // Title insurance (condos/townhouses only, not co-ops)
+  const title = type==='coop' ? 0 : price*0.004;
+
+  // Mortgage recording tax (NYC) — only if financing
+  const mrt = finance==='yes' ? (loan<=500000 ? loan*0.018 : loan*0.01925) : 0;
+
+  // Bank/lender fees
+  const bank = finance==='yes' ? 2500 : 0;
+
+  // New dev sponsor attorney
+  const sponsorAtty = newdev==='yes' ? 2000 : 0;
+
+  const closingCosts = mansion + transfer + attorney + title + mrt + bank + sponsorAtty;
+  const totalCash    = closingCosts + dp;
+
+  document.getElementById('c-total').textContent     = fmt(closingCosts);
+  document.getElementById('c-mansion').textContent   = price>=1000000 ? fmt(mansion) : 'N/A (under $1M)';
+  document.getElementById('c-transfer').textContent  = newdev==='yes' ? fmt(transfer) : 'Paid by seller';
+  document.getElementById('c-attorney').textContent  = fmt(attorney);
+  document.getElementById('c-title').textContent     = type==='coop' ? 'N/A (co-op)' : fmt(title);
+  document.getElementById('c-mrt').textContent       = finance==='yes' ? fmt(mrt) : 'N/A (all cash)';
+  document.getElementById('c-bank').textContent      = finance==='yes' ? fmt(bank) : 'N/A (all cash)';
+  document.getElementById('c-downpmt').textContent   = fmt(dp);
+  document.getElementById('c-cash').textContent      = fmt(totalCash);
+}
+calcCosts();
+</script>
+
+
+<script>
+function doHeroSearch(){
+  const q = document.getElementById('hero-search').value.trim();
+  const type = document.getElementById('hero-type').value;
+  let url = 'https://serhant.com/home-search/listings?';
+  const params = [];
+  if(q) params.push('omnibox=' + encodeURIComponent(q));
+  if(type === 'rent') params.push('isLease=true');
+  // Always show Kateryna's agent context
+  params.push('sortBy=LIST_PRICE&sortDirection=DESC');
+  url += params.join('&');
+  window.open(url, '_blank');
+}
+
+</script>
+</body>
+</html>

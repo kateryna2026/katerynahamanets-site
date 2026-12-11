@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://katerynahamanets.com/sitemap.xml
